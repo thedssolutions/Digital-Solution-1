@@ -39,7 +39,7 @@ if (prepare.status !== 0) {
 
 const server = spawn(process.execPath, [standaloneServer], {
   stdio: "inherit",
-  env: { ...process.env, PORT: process.env.PORT },
+  env: { ...process.env, HOSTNAME: "0.0.0.0", PORT: process.env.PORT },
 });
 
 for (const signal of ["SIGINT", "SIGTERM"]) {
