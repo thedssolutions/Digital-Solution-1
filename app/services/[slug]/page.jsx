@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 import { getServices } from "@/lib/services";
 import { getSiteSettings } from "@/lib/siteSettings";
 import { getPageMetadata } from "@/lib/pageMetadata";
@@ -20,6 +21,12 @@ import "@/styles/service-detail.css";
 export const dynamicParams = true;
 
 export async function generateStaticParams() {
+  if (!getCmsApiUrl()) {
+    console.warn(
+      "CMS URL is not available during build; service pages will render on demand.",
+    );
+    return [];
+  }
   return (await getServices()).map(({ slug }) => ({ slug }));
 }
 

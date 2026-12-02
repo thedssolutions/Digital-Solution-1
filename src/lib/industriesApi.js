@@ -1,7 +1,8 @@
 import { cache } from "react";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 
 export const getIndustries = cache(async function getIndustries() {
-  const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+  const apiUrl = getCmsApiUrl();
   if (!apiUrl) {
     throw new Error("NEXT_PUBLIC_CMS_API_URL is required to load industries.");
   }
