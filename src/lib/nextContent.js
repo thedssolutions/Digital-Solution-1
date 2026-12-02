@@ -57,9 +57,10 @@ function formatBody(body = "") {
 }
 
 function contentFromEntry(entry) {
+  const slug = entry?.slug ?? entry?.id;
   if (
     !entry ||
-    typeof entry.slug !== "string" ||
+    typeof slug !== "string" ||
     !entry.data ||
     typeof entry.data !== "object" ||
     Array.isArray(entry.data) ||
@@ -69,7 +70,7 @@ function contentFromEntry(entry) {
   }
 
   return {
-    id: entry.slug,
+    id: slug,
     data: entry.data,
     body: formatBody(entry.body),
   };
