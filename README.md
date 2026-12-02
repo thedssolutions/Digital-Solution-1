@@ -37,6 +37,8 @@ The client uses Next.js server rendering, middleware, and route handlers, so it 
 
 The frontend continues to use the CMS API on Render. For each frontend release, rebuild the bundle and replace the application files while retaining the cPanel environment settings.
 
+For the PaaS deployment, `npm start` checks for the production `.next/BUILD_ID` and runs `npm run build` if the build artifact was not included in the release. When the artifact is present, startup launches Next.js directly.
+
 ## Services API
 
 The services directory and detail pages load published records from the CMS at `NEXT_PUBLIC_CMS_API_URL/services`. Each service should include `slug`, `title`, `summary`, `category`, `icon`, and `capabilities` (an array of strings). An optional `price` string is displayed on the card; cards without one show “Custom quote.” The `slug` is used by the service detail URL.

@@ -16,7 +16,7 @@
     "build": "node scripts/themeGenerator.js && next build",
     "build:cloudflare": "npm run build",
     "build:cpanel": "npm run build && node scripts/prepareCpanel.mjs",
-    "start": "next start",
+    "start": "node scripts/startProduction.mjs",
     "check": "tsc --noEmit",
     "format": "prettier -w ./app ./src/components",
     "audit:headings": "node scripts/auditHeadings.mjs",
