@@ -2,11 +2,11 @@ import { spawn, spawnSync } from "node:child_process";
 import { existsSync } from "node:fs";
 import { resolve } from "node:path";
 
-const buildIdPath = resolve(".next", "BUILD_ID");
+const standaloneServer = resolve(".next", "standalone", "server.js");
 
-if (!existsSync(buildIdPath)) {
+if (!existsSync(standaloneServer)) {
   console.info(
-    "Production build is missing; running the configured build before startup.",
+    "Standalone production server is missing; running the configured build before startup.",
   );
   const build = spawnSync("npm", ["run", "build"], {
     stdio: "inherit",
@@ -21,9 +21,25 @@ if (!existsSync(buildIdPath)) {
   }
 }
 
-const nextCli = resolve("node_modules", "next", "dist", "bin", "next");
-const server = spawn(process.execPath, [nextCli, "start"], {
+if (!existsSync(standaloneServer)) {
+  throw new Error("Next.js standalone server was not generated.");
+}
+
+const prepare = spawnSync(
+  process.execPath,
+  [resolve("scripts", "prepareCpanel.mjs")],
+  { stdio: "inherit" },
+);
+if (prepare.error) {
+  throw prepare.error;
+}
+if (prepare.status !== 0) {
+  process.exit(prepare.status ?? 1);
+}
+
+const server = spawn(process.execPath, [standaloneServer], {
   stdio: "inherit",
+  env: { ...process.env, PORT: process.env.PORT },
 });
 
 for (const signal of ["SIGINT", "SIGTERM"]) {

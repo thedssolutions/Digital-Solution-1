@@ -37,7 +37,7 @@ The client uses Next.js server rendering, middleware, and route handlers, so it 
 
 The frontend continues to use the CMS API on Render. For each frontend release, rebuild the bundle and replace the application files while retaining the cPanel environment settings.
 
-For the PaaS deployment, `npm start` checks for the production `.next/BUILD_ID` and runs `npm run build` if the build artifact was not included in the release. When the artifact is present, startup launches Next.js directly.
+For the PaaS deployment, `npm start` checks for `.next/standalone/server.js` and runs `npm run build` if the standalone build was not included in the release. It prepares the standalone bundle's `public/` and `.next/static/` assets, then starts the standalone server.
 
 ## Services API
 
