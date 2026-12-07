@@ -1,0 +1,50 @@
+[
+  {
+    "slug": "founder",
+    "data": {
+      "title": "A founder-led approach",
+      "description": "Start with the business challenge, agree on priorities and keep the work connected to outcomes that matter.",
+      "points": [
+        "A clear discovery conversation before recommendations",
+        "Practical priorities shaped around your goals and resources",
+        "Direct communication as work moves from plan to delivery"
+      ]
+    }
+  },
+  {
+    "slug": "co-founder",
+    "data": {
+      "title": "Working as one team",
+      "description": "Good digital work needs close coordination between strategy, creative, technology and the people who know your business best.",
+      "points": [
+        "Shared context and clear responsibilities",
+        "Collaboration across creative and technical work",
+        "Regular opportunities to review and refine the approach"
+      ]
+    }
+  },
+  {
+    "slug": "team",
+    "data": {
+      "title": "Our team",
+      "description": "A collaborative team brings the right mix of marketing, design and development skills to each project.",
+      "points": [
+        "Specialists aligned to the needs of the work",
+        "A consistent point of contact through delivery",
+        "Knowledge sharing and clear handovers"
+      ]
+    }
+  },
+  {
+    "slug": "why-us",
+    "data": {
+      "title": "Why work with DS Solution",
+      "description": "Choose a partner that values clear communication, thoughtful execution and progress you can understand.",
+      "points": [
+        "Plans shaped around your business rather than a fixed template",
+        "Connected marketing, design and development capabilities",
+        "Transparent updates and useful next steps"
+      ]
+    }
+  }
+]

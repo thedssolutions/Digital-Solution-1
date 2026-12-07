@@ -1,0 +1,247 @@
+{
+  "config": {
+    "site": {
+      "title": "DS Solution",
+      "base_url": "https://thedssolution.com",
+      "base_path": "/",
+      "trailing_slash": false,
+      "favicon": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359236/digital-solution/assets/client/images/favicon.png",
+      "logo": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359236/digital-solution/assets/client/images/ds-solution-logo.png",
+      "logo_width": "190",
+      "logo_height": "56",
+      "logo_text": "DS Solution"
+    },
+    "settings": {
+      "sticky_header": true
+    },
+    "params": {
+      "contact_form_action": "/api/contact",
+      "checklist_form_action": "#",
+      "apply_form_action": "#",
+      "copyright": "Copyright &copy; 2026 <strong>DS Solution</strong>. All rights reserved.",
+      "footer_tagline": "Building websites. Building brands. Growing businesses.",
+      "footer_email": "info@thedssolution.com",
+      "footer_phone": "+91 88721 50361",
+      "footer_email_secondary": "inquiry@thedssolution.com",
+      "footer_phone_secondary": "+91 9988051081",
+      "footer_phone_tertiary": "+1 (888) 765-2880"
+    },
+    "navigation_button": {
+      "enable": true,
+      "label": "Let’s Talk",
+      "link": "/contact"
+    },
+    "google_tag_manager": {
+      "enable": false,
+      "gtm_id": "GTM-XXXXXX"
+    },
+    "metadata": {
+      "meta_author": "DS Solution",
+      "meta_image": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359243/digital-solution/assets/client/images/og-image.png",
+      "meta_description": "DS Solution helps ambitious businesses grow with digital marketing, website development, branding, SEO and performance campaigns."
+    }
+  },
+  "theme": {
+    "colors": {
+      "default": {
+        "theme_color": {
+          "primary": "#1769F5",
+          "primary_light": "#6254D8",
+          "secondary": "#12B8D4",
+          "body": "#F6F8FF",
+          "border": "#DDE4F2",
+          "light": "#FFFFFF",
+          "dark": "#09162F"
+        },
+        "text_color": {
+          "text": "#34415C",
+          "text_dark": "#101B33",
+          "text_light": "#64718A"
+        }
+      },
+      "darkmode": {
+        "theme_color": {
+          "primary": "#4D8BFF",
+          "primary_light": "#967BFF",
+          "secondary": "#31D0E2",
+          "body": "#0A1020",
+          "border": "#25324B",
+          "light": "#121C32",
+          "dark": "#070C18"
+        },
+        "text_color": {
+          "text": "#D6DFF0",
+          "text_dark": "#FFFFFF",
+          "text_light": "#A5B2C9"
+        }
+      }
+    },
+    "fonts": {
+      "font_family": {
+        "primary": "Inter+Tight:wght@400;500;600",
+        "primary_type": "sans-serif",
+        "secondary": "Urbanist:wght@500;700",
+        "secondary_type": "sans-serif"
+      },
+      "font_size": {
+        "base": "16",
+        "scale": "1.25"
+      }
+    }
+  },
+  "menu": {
+    "main": [
+      { "name": "Home", "url": "/" },
+      { "name": "About", "url": "/about" },
+      { "name": "Services", "url": "/services" },
+      { "name": "Industries", "url": "/industries" },
+      { "name": "Legal", "url": "/legal" },
+      { "name": "Portfolio", "url": "/portfolio" },
+      { "name": "Blog", "url": "/blog" },
+      { "name": "SMM", "url": "/smm" },
+      { "name": "Contact", "url": "/contact" }
+    ],
+    "footer_col_1_title": "Explore",
+    "footer_col_2_title": "Services",
+    "footer_col_3_title": "Legal",
+    "footer_primary": [
+      { "name": "Home", "url": "/" },
+      { "name": "About DS Solution", "url": "/about" },
+      { "name": "Portfolio", "url": "/portfolio" },
+      { "name": "Contact", "url": "/contact" },
+      { "name": "FAQs", "url": "/faqs" }
+    ],
+    "footer_resource": [
+      { "name": "Digital Marketing", "url": "/services/digital-marketing" },
+      {
+        "name": "Web Development & Website/UI/UX Design",
+        "url": "/services/web-development"
+      },
+      { "name": "SEO & Content Services", "url": "/services/seo" },
+      { "name": "Local SEO", "url": "/services/local-seo" },
+      { "name": "PPC Services", "url": "/services/google-ads" },
+      { "name": "Paid Social Ads", "url": "/services/meta-ads" },
+      { "name": "Creative Design", "url": "/services/graphic-design" },
+      {
+        "name": "Social Media Management",
+        "url": "/services/social-media-marketing"
+      },
+      {
+        "name": "Influencer Marketing",
+        "url": "/services/influencer-marketing"
+      },
+      { "name": "App Development", "url": "/services/app-development" }
+    ],
+    "footer_legal": [
+      { "name": "Privacy Policy", "url": "/privacy-policy" },
+      {
+        "name": "Cancellation and Refund Policy",
+        "url": "/cancellation-and-refund-policy"
+      }
+    ]
+  },
+  "social": {
+    "main": [
+      {
+        "name": "instagram",
+        "icon": "FaInstagram",
+        "link": "https://www.instagram.com/"
+      },
+      {
+        "name": "youtube",
+        "icon": "FaYoutube",
+        "link": "https://www.youtube.com/@thedssolution"
+      }
+    ],
+    "floating": [
+      {
+        "name": "Facebook",
+        "link": "https://www.facebook.com/thedssolution/"
+      },
+      {
+        "name": "Instagram",
+        "link": "https://www.instagram.com/digital__solutions___"
+      },
+      {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/pallavi-thedssolution/"
+      },
+      {
+        "name": "YouTube",
+        "link": "https://www.youtube.com/@thedssolution"
+      }
+    ]
+  },
+  "locations": {
+    "domestic": [
+      "Mumbai",
+      "Delhi",
+      "Bangalore",
+      "Hyderabad",
+      "Chennai",
+      "Kolkata",
+      "Ahmedabad",
+      "Pune",
+      "Noida",
+      "Gurgaon",
+      "Jaipur",
+      "Dehradun",
+      "Uttarakhand",
+      "Chandigarh",
+      "Lucknow",
+      "Surat",
+      "Indore",
+      "Nagpur",
+      "Kochi",
+      "Coimbatore",
+      "Ghaziabad",
+      "Faridabad",
+      "Thane",
+      "Navi Mumbai",
+      "Bhopal",
+      "Visakhapatnam",
+      "Patna",
+      "Bhubaneswar",
+      "Vadodara",
+      "Rajkot",
+      "Ludhiana",
+      "Amritsar",
+      "Kanpur",
+      "Varanasi",
+      "Agra",
+      "Nashik",
+      "Mysuru",
+      "Mangalore",
+      "Goa",
+      "Guwahati",
+      "Raipur",
+      "Ranchi",
+      "Jodhpur",
+      "Udaipur",
+      "Vijayawada",
+      "Thiruvananthapuram",
+      "Madurai",
+      "Meerut",
+      "Moradabad",
+      "Prayagraj",
+      "Jammu",
+      "Gwalior",
+      "Gorakhpur",
+      "Ajmer",
+      "Kota",
+      "Jabalpur",
+      "Solapur",
+      "Kolhapur",
+      "Mohali"
+    ],
+    "international": [
+      "USA",
+      "Australia",
+      "UK",
+      "Canada",
+      "Dubai",
+      "Singapore",
+      "Malaysia"
+    ]
+  }
+}

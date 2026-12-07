@@ -1,0 +1,1337 @@
+[
+  {
+    "slug": "marketing-for-hospitals",
+    "title": "Hospitals",
+    "category": "Healthcare",
+    "icon": "🏥",
+    "number": "01",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample hospitals growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-clinics",
+    "title": "Clinics",
+    "category": "Healthcare",
+    "icon": "🩺",
+    "number": "02",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample clinics growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-dental-clinics",
+    "title": "Dental Clinics",
+    "category": "Healthcare",
+    "icon": "🦷",
+    "number": "03",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample dental clinics growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-diagnostic-centers",
+    "title": "Diagnostic Centers",
+    "category": "Healthcare",
+    "icon": "🔬",
+    "number": "04",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample diagnostic centers growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-pharmaceutical-companies",
+    "title": "Pharmaceutical Companies",
+    "category": "Healthcare",
+    "icon": "💊",
+    "number": "05",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample pharmaceutical companies growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-medical-equipment-suppliers",
+    "title": "Medical Equipment Suppliers",
+    "category": "Healthcare",
+    "icon": "🩻",
+    "number": "06",
+    "summary": "Focused digital growth to help people find trusted care and understand the next step.",
+    "challenge": "Building trust while making it simple for people to find the right service and book an appointment.",
+    "channels": [
+      "Local search and profile management",
+      "Patient-friendly website content",
+      "Appointment enquiry campaigns"
+    ],
+    "samplePlan": "A sample medical equipment suppliers growth plan could combine local search and profile management, patient-friendly website content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-schools",
+    "title": "Schools",
+    "category": "Education",
+    "icon": "🏫",
+    "number": "07",
+    "summary": "Focused digital growth to help learners and families discover programs that fit their goals.",
+    "challenge": "Standing out during decision season and guiding prospective students from discovery to enquiry.",
+    "channels": [
+      "Admissions landing pages",
+      "Search and social campaigns",
+      "Useful information for families and learners"
+    ],
+    "samplePlan": "A sample schools growth plan could combine admissions landing pages, search and social campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-colleges",
+    "title": "Colleges",
+    "category": "Education",
+    "icon": "🏛️",
+    "number": "08",
+    "summary": "Focused digital growth to help learners and families discover programs that fit their goals.",
+    "challenge": "Standing out during decision season and guiding prospective students from discovery to enquiry.",
+    "channels": [
+      "Admissions landing pages",
+      "Search and social campaigns",
+      "Useful information for families and learners"
+    ],
+    "samplePlan": "A sample colleges growth plan could combine admissions landing pages, search and social campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-universities",
+    "title": "Universities",
+    "category": "Education",
+    "icon": "🎓",
+    "number": "09",
+    "summary": "Focused digital growth to help learners and families discover programs that fit their goals.",
+    "challenge": "Standing out during decision season and guiding prospective students from discovery to enquiry.",
+    "channels": [
+      "Admissions landing pages",
+      "Search and social campaigns",
+      "Useful information for families and learners"
+    ],
+    "samplePlan": "A sample universities growth plan could combine admissions landing pages, search and social campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-edtech-companies",
+    "title": "EdTech Companies",
+    "category": "Education",
+    "icon": "💻",
+    "number": "10",
+    "summary": "Focused digital growth to help learners and families discover programs that fit their goals.",
+    "challenge": "Standing out during decision season and guiding prospective students from discovery to enquiry.",
+    "channels": [
+      "Admissions landing pages",
+      "Search and social campaigns",
+      "Useful information for families and learners"
+    ],
+    "samplePlan": "A sample edtech companies growth plan could combine admissions landing pages, search and social campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-coaching-institutes",
+    "title": "Coaching Institutes",
+    "category": "Education",
+    "icon": "📚",
+    "number": "11",
+    "summary": "Focused digital growth to help learners and families discover programs that fit their goals.",
+    "challenge": "Standing out during decision season and guiding prospective students from discovery to enquiry.",
+    "channels": [
+      "Admissions landing pages",
+      "Search and social campaigns",
+      "Useful information for families and learners"
+    ],
+    "samplePlan": "A sample coaching institutes growth plan could combine admissions landing pages, search and social campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-property-consultants",
+    "title": "Property Consultants",
+    "category": "Real Estate",
+    "icon": "🏡",
+    "number": "12",
+    "summary": "Focused digital growth to connect property seekers with relevant listings and timely conversations.",
+    "challenge": "Reaching qualified buyers and renters with clear property information and a reliable follow-up journey.",
+    "channels": [
+      "Local search visibility",
+      "Property-focused paid campaigns",
+      "Lead capture and follow-up journeys"
+    ],
+    "samplePlan": "A sample property consultants growth plan could combine local search visibility, property-focused paid campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-construction-companies",
+    "title": "Construction Companies",
+    "category": "Real Estate",
+    "icon": "🏗️",
+    "number": "13",
+    "summary": "Focused digital growth to connect property seekers with relevant listings and timely conversations.",
+    "challenge": "Reaching qualified buyers and renters with clear property information and a reliable follow-up journey.",
+    "channels": [
+      "Local search visibility",
+      "Property-focused paid campaigns",
+      "Lead capture and follow-up journeys"
+    ],
+    "samplePlan": "A sample construction companies growth plan could combine local search visibility, property-focused paid campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-architecture-firms",
+    "title": "Architecture Firms",
+    "category": "Real Estate",
+    "icon": "📐",
+    "number": "14",
+    "summary": "Focused digital growth to connect property seekers with relevant listings and timely conversations.",
+    "challenge": "Reaching qualified buyers and renters with clear property information and a reliable follow-up journey.",
+    "channels": [
+      "Local search visibility",
+      "Property-focused paid campaigns",
+      "Lead capture and follow-up journeys"
+    ],
+    "samplePlan": "A sample architecture firms growth plan could combine local search visibility, property-focused paid campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-interior-designers",
+    "title": "Interior Designers",
+    "category": "Real Estate",
+    "icon": "🛋️",
+    "number": "15",
+    "summary": "Focused digital growth to connect property seekers with relevant listings and timely conversations.",
+    "challenge": "Reaching qualified buyers and renters with clear property information and a reliable follow-up journey.",
+    "channels": [
+      "Local search visibility",
+      "Property-focused paid campaigns",
+      "Lead capture and follow-up journeys"
+    ],
+    "samplePlan": "A sample interior designers growth plan could combine local search visibility, property-focused paid campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-retail-stores",
+    "title": "Retail Stores",
+    "category": "E-Commerce & Retail",
+    "icon": "🛍️",
+    "number": "16",
+    "summary": "Focused digital growth to turn product discovery into confident purchases and repeat customers.",
+    "challenge": "Making product value easy to understand and keeping acquisition connected to conversion and retention.",
+    "channels": [
+      "Product discovery and shopping campaigns",
+      "Conversion-focused product pages",
+      "Retention and remarketing flows"
+    ],
+    "samplePlan": "A sample retail stores growth plan could combine product discovery and shopping campaigns, conversion-focused product pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-fashion-brands",
+    "title": "Fashion Brands",
+    "category": "E-Commerce & Retail",
+    "icon": "👗",
+    "number": "17",
+    "summary": "Focused digital growth to turn product discovery into confident purchases and repeat customers.",
+    "challenge": "Making product value easy to understand and keeping acquisition connected to conversion and retention.",
+    "channels": [
+      "Product discovery and shopping campaigns",
+      "Conversion-focused product pages",
+      "Retention and remarketing flows"
+    ],
+    "samplePlan": "A sample fashion brands growth plan could combine product discovery and shopping campaigns, conversion-focused product pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-apparel-manufacturers",
+    "title": "Apparel Manufacturers",
+    "category": "E-Commerce & Retail",
+    "icon": "👕",
+    "number": "18",
+    "summary": "Focused digital growth to turn product discovery into confident purchases and repeat customers.",
+    "challenge": "Making product value easy to understand and keeping acquisition connected to conversion and retention.",
+    "channels": [
+      "Product discovery and shopping campaigns",
+      "Conversion-focused product pages",
+      "Retention and remarketing flows"
+    ],
+    "samplePlan": "A sample apparel manufacturers growth plan could combine product discovery and shopping campaigns, conversion-focused product pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-jewelry-stores",
+    "title": "Jewelry Stores",
+    "category": "E-Commerce & Retail",
+    "icon": "💎",
+    "number": "19",
+    "summary": "Focused digital growth to turn product discovery into confident purchases and repeat customers.",
+    "challenge": "Making product value easy to understand and keeping acquisition connected to conversion and retention.",
+    "channels": [
+      "Product discovery and shopping campaigns",
+      "Conversion-focused product pages",
+      "Retention and remarketing flows"
+    ],
+    "samplePlan": "A sample jewelry stores growth plan could combine product discovery and shopping campaigns, conversion-focused product pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-beauty-and-cosmetics",
+    "title": "Beauty & Cosmetics",
+    "category": "E-Commerce & Retail",
+    "icon": "💄",
+    "number": "20",
+    "summary": "Focused digital growth to turn product discovery into confident purchases and repeat customers.",
+    "challenge": "Making product value easy to understand and keeping acquisition connected to conversion and retention.",
+    "channels": [
+      "Product discovery and shopping campaigns",
+      "Conversion-focused product pages",
+      "Retention and remarketing flows"
+    ],
+    "samplePlan": "A sample beauty & cosmetics growth plan could combine product discovery and shopping campaigns, conversion-focused product pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-salons",
+    "title": "Salons",
+    "category": "Beauty & Wellness",
+    "icon": "✂️",
+    "number": "21",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample salons growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-spas-and-wellness",
+    "title": "Spas & Wellness",
+    "category": "Beauty & Wellness",
+    "icon": "🧘",
+    "number": "22",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample spas & wellness growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-fitness-centers",
+    "title": "Fitness Centers",
+    "category": "Beauty & Wellness",
+    "icon": "🏋️",
+    "number": "23",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample fitness centers growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-gyms",
+    "title": "Gyms",
+    "category": "Beauty & Wellness",
+    "icon": "🤼",
+    "number": "24",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample gyms growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-yoga-studios",
+    "title": "Yoga Studios",
+    "category": "Beauty & Wellness",
+    "icon": "🧘‍♀️",
+    "number": "25",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample yoga studios growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-sports-academies",
+    "title": "Sports Academies",
+    "category": "Beauty & Wellness",
+    "icon": "⚽",
+    "number": "26",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample sports academies growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-dermatology-clinics",
+    "title": "Dermatology Clinics",
+    "category": "Beauty & Wellness",
+    "icon": "🧖‍♀️",
+    "number": "27",
+    "summary": "Focused digital growth to showcase expertise, build local trust and encourage repeat bookings.",
+    "challenge": "Turning visual proof and local discovery into a steady flow of relevant appointments and memberships.",
+    "channels": [
+      "Local search and review journeys",
+      "Visual social content",
+      "Booking and re-engagement campaigns"
+    ],
+    "samplePlan": "A sample dermatology clinics growth plan could combine local search and review journeys, visual social content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-hotels",
+    "title": "Hotels",
+    "category": "Hospitality & Food",
+    "icon": "🏨",
+    "number": "28",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample hotels growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-resorts",
+    "title": "Resorts",
+    "category": "Hospitality & Food",
+    "icon": "🏖️",
+    "number": "29",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample resorts growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-homestays",
+    "title": "Homestays",
+    "category": "Hospitality & Food",
+    "icon": "🏠",
+    "number": "30",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample homestays growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-restaurants",
+    "title": "Restaurants",
+    "category": "Hospitality & Food",
+    "icon": "🍽️",
+    "number": "31",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample restaurants growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-cafes",
+    "title": "Cafes",
+    "category": "Hospitality & Food",
+    "icon": "☕",
+    "number": "32",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample cafes growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-cloud-kitchens",
+    "title": "Cloud Kitchens",
+    "category": "Hospitality & Food",
+    "icon": "📦",
+    "number": "33",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample cloud kitchens growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-catering-services",
+    "title": "Catering Services",
+    "category": "Hospitality & Food",
+    "icon": "🍱",
+    "number": "34",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample catering services growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-bakeries",
+    "title": "Bakeries",
+    "category": "Hospitality & Food",
+    "icon": "🥐",
+    "number": "35",
+    "summary": "Focused digital growth to put the experience in front of nearby guests and hungry customers.",
+    "challenge": "Keeping discovery current and converting seasonal interest into reservations, visits or direct orders.",
+    "channels": [
+      "Maps and local discovery",
+      "Menu and experience-led content",
+      "Offers, reservations and order campaigns"
+    ],
+    "samplePlan": "A sample bakeries growth plan could combine maps and local discovery, menu and experience-led content and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-travel-agencies",
+    "title": "Travel Agencies",
+    "category": "Travel & Events",
+    "icon": "✈️",
+    "number": "36",
+    "summary": "Focused digital growth to inspire people early and make planning or booking feel effortless.",
+    "challenge": "Building confidence in a considered purchase and staying visible during the right planning window.",
+    "channels": [
+      "Visual storytelling and social proof",
+      "Seasonal search campaigns",
+      "Enquiry and booking journeys"
+    ],
+    "samplePlan": "A sample travel agencies growth plan could combine visual storytelling and social proof, seasonal search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-tour-operators",
+    "title": "Tour Operators",
+    "category": "Travel & Events",
+    "icon": "🗺️",
+    "number": "37",
+    "summary": "Focused digital growth to inspire people early and make planning or booking feel effortless.",
+    "challenge": "Building confidence in a considered purchase and staying visible during the right planning window.",
+    "channels": [
+      "Visual storytelling and social proof",
+      "Seasonal search campaigns",
+      "Enquiry and booking journeys"
+    ],
+    "samplePlan": "A sample tour operators growth plan could combine visual storytelling and social proof, seasonal search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-event-management",
+    "title": "Event Management",
+    "category": "Travel & Events",
+    "icon": "🎪",
+    "number": "38",
+    "summary": "Focused digital growth to inspire people early and make planning or booking feel effortless.",
+    "challenge": "Building confidence in a considered purchase and staying visible during the right planning window.",
+    "channels": [
+      "Visual storytelling and social proof",
+      "Seasonal search campaigns",
+      "Enquiry and booking journeys"
+    ],
+    "samplePlan": "A sample event management growth plan could combine visual storytelling and social proof, seasonal search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-wedding-planners",
+    "title": "Wedding Planners",
+    "category": "Travel & Events",
+    "icon": "💒",
+    "number": "39",
+    "summary": "Focused digital growth to inspire people early and make planning or booking feel effortless.",
+    "challenge": "Building confidence in a considered purchase and staying visible during the right planning window.",
+    "channels": [
+      "Visual storytelling and social proof",
+      "Seasonal search campaigns",
+      "Enquiry and booking journeys"
+    ],
+    "samplePlan": "A sample wedding planners growth plan could combine visual storytelling and social proof, seasonal search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-photography-studios",
+    "title": "Photography Studios",
+    "category": "Travel & Events",
+    "icon": "📷",
+    "number": "40",
+    "summary": "Focused digital growth to inspire people early and make planning or booking feel effortless.",
+    "challenge": "Building confidence in a considered purchase and staying visible during the right planning window.",
+    "channels": [
+      "Visual storytelling and social proof",
+      "Seasonal search campaigns",
+      "Enquiry and booking journeys"
+    ],
+    "samplePlan": "A sample photography studios growth plan could combine visual storytelling and social proof, seasonal search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-manufacturing-companies",
+    "title": "Manufacturing Companies",
+    "category": "Manufacturing & Auto",
+    "icon": "🏭",
+    "number": "41",
+    "summary": "Focused digital growth to reach the right buyers with clear product value and dependable expertise.",
+    "challenge": "Explaining complex offerings to decision-makers and creating a clear path from research to sales conversation.",
+    "channels": [
+      "Product and capability pages",
+      "B2B search and lead campaigns",
+      "Sales enquiry tracking"
+    ],
+    "samplePlan": "A sample manufacturing companies growth plan could combine product and capability pages, b2b search and lead campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-industrial-equipment",
+    "title": "Industrial Equipment",
+    "category": "Manufacturing & Auto",
+    "icon": "⚙️",
+    "number": "42",
+    "summary": "Focused digital growth to reach the right buyers with clear product value and dependable expertise.",
+    "challenge": "Explaining complex offerings to decision-makers and creating a clear path from research to sales conversation.",
+    "channels": [
+      "Product and capability pages",
+      "B2B search and lead campaigns",
+      "Sales enquiry tracking"
+    ],
+    "samplePlan": "A sample industrial equipment growth plan could combine product and capability pages, b2b search and lead campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-automobile-dealers",
+    "title": "Automobile Dealers",
+    "category": "Manufacturing & Auto",
+    "icon": "🚗",
+    "number": "43",
+    "summary": "Focused digital growth to reach the right buyers with clear product value and dependable expertise.",
+    "challenge": "Explaining complex offerings to decision-makers and creating a clear path from research to sales conversation.",
+    "channels": [
+      "Product and capability pages",
+      "B2B search and lead campaigns",
+      "Sales enquiry tracking"
+    ],
+    "samplePlan": "A sample automobile dealers growth plan could combine product and capability pages, b2b search and lead campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-auto-service-centers",
+    "title": "Auto Service Centers",
+    "category": "Manufacturing & Auto",
+    "icon": "🔧",
+    "number": "44",
+    "summary": "Focused digital growth to reach the right buyers with clear product value and dependable expertise.",
+    "challenge": "Explaining complex offerings to decision-makers and creating a clear path from research to sales conversation.",
+    "channels": [
+      "Product and capability pages",
+      "B2B search and lead campaigns",
+      "Sales enquiry tracking"
+    ],
+    "samplePlan": "A sample auto service centers growth plan could combine product and capability pages, b2b search and lead campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-logistics-companies",
+    "title": "Logistics Companies",
+    "category": "Logistics & Warehousing",
+    "icon": "🚛",
+    "number": "45",
+    "summary": "Focused digital growth to make capabilities easy to evaluate for businesses with real operational needs.",
+    "challenge": "Reaching business buyers who need dependable capacity, transparent service details and a quick response.",
+    "channels": [
+      "Service-area search visibility",
+      "B2B lead generation",
+      "Capability and case content"
+    ],
+    "samplePlan": "A sample logistics companies growth plan could combine service-area search visibility, b2b lead generation and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-transportation-services",
+    "title": "Transportation Services",
+    "category": "Logistics & Warehousing",
+    "icon": "🚌",
+    "number": "46",
+    "summary": "Focused digital growth to make capabilities easy to evaluate for businesses with real operational needs.",
+    "challenge": "Reaching business buyers who need dependable capacity, transparent service details and a quick response.",
+    "channels": [
+      "Service-area search visibility",
+      "B2B lead generation",
+      "Capability and case content"
+    ],
+    "samplePlan": "A sample transportation services growth plan could combine service-area search visibility, b2b lead generation and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-warehousing",
+    "title": "Warehousing",
+    "category": "Logistics & Warehousing",
+    "icon": "🏢",
+    "number": "47",
+    "summary": "Focused digital growth to make capabilities easy to evaluate for businesses with real operational needs.",
+    "challenge": "Reaching business buyers who need dependable capacity, transparent service details and a quick response.",
+    "channels": [
+      "Service-area search visibility",
+      "B2B lead generation",
+      "Capability and case content"
+    ],
+    "samplePlan": "A sample warehousing growth plan could combine service-area search visibility, b2b lead generation and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-banks",
+    "title": "Banks",
+    "category": "Finance & Legal",
+    "icon": "🏦",
+    "number": "48",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample banks growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-insurance-companies",
+    "title": "Insurance Companies",
+    "category": "Finance & Legal",
+    "icon": "🛡️",
+    "number": "49",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample insurance companies growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-fintech-startups",
+    "title": "FinTech Startups",
+    "category": "Finance & Legal",
+    "icon": "📱",
+    "number": "50",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample fintech startups growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-investment-firms",
+    "title": "Investment Firms",
+    "category": "Finance & Legal",
+    "icon": "📈",
+    "number": "51",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample investment firms growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-accounting-firms",
+    "title": "Accounting Firms",
+    "category": "Finance & Legal",
+    "icon": "🧮",
+    "number": "52",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample accounting firms growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-ca-firms",
+    "title": "CA Firms",
+    "category": "Finance & Legal",
+    "icon": "📋",
+    "number": "53",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample ca firms growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-law-firms",
+    "title": "Law Firms",
+    "category": "Finance & Legal",
+    "icon": "⚖️",
+    "number": "54",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample law firms growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-legal-consultants",
+    "title": "Legal Consultants",
+    "category": "Finance & Legal",
+    "icon": "📜",
+    "number": "55",
+    "summary": "Focused digital growth to communicate expertise clearly and earn trust before the first consultation.",
+    "challenge": "Making specialist services understandable while building credibility and attracting suitable enquiries.",
+    "channels": [
+      "Expert-led educational content",
+      "High-intent search campaigns",
+      "Consultation enquiry journeys"
+    ],
+    "samplePlan": "A sample legal consultants growth plan could combine expert-led educational content, high-intent search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-it-companies",
+    "title": "IT Companies",
+    "category": "Technology & IT",
+    "icon": "💻",
+    "number": "56",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample it companies growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-software-development",
+    "title": "Software Development",
+    "category": "Technology & IT",
+    "icon": "👩‍💻",
+    "number": "57",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample software development growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-saas-companies",
+    "title": "SaaS Companies",
+    "category": "Technology & IT",
+    "icon": "☁️",
+    "number": "58",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample saas companies growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-cybersecurity",
+    "title": "Cybersecurity",
+    "category": "Technology & IT",
+    "icon": "🔒",
+    "number": "59",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample cybersecurity growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-digital-marketing-agencies",
+    "title": "Digital Marketing Agencies",
+    "category": "Technology & IT",
+    "icon": "📣",
+    "number": "60",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample digital marketing agencies growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-advertising-agencies",
+    "title": "Advertising Agencies",
+    "category": "Technology & IT",
+    "icon": "📺",
+    "number": "61",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample advertising agencies growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-media-companies",
+    "title": "Media Companies",
+    "category": "Technology & IT",
+    "icon": "📰",
+    "number": "62",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample media companies growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-news-and-publishing",
+    "title": "News & Publishing",
+    "category": "Technology & IT",
+    "icon": "🗞️",
+    "number": "63",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample news & publishing growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-telecommunications",
+    "title": "Telecommunications",
+    "category": "Technology & IT",
+    "icon": "📡",
+    "number": "64",
+    "summary": "Focused digital growth to turn technical value into a clear story for buyers and users.",
+    "challenge": "Differentiating in a crowded market and helping prospects understand the use case, value and next step.",
+    "channels": [
+      "Use-case and solution content",
+      "Demand generation campaigns",
+      "Demo and lead conversion journeys"
+    ],
+    "samplePlan": "A sample telecommunications growth plan could combine use-case and solution content, demand generation campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-ngos",
+    "title": "NGOs",
+    "category": "NGO & Government",
+    "icon": "🌿",
+    "number": "65",
+    "summary": "Focused digital growth to reach communities, partners and supporters with clear, accessible communication.",
+    "challenge": "Building awareness and participation while communicating purpose, outcomes and ways to get involved.",
+    "channels": [
+      "Community-focused storytelling",
+      "Accessible campaign pages",
+      "Volunteer and partner outreach"
+    ],
+    "samplePlan": "A sample ngos growth plan could combine community-focused storytelling, accessible campaign pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-non-profit-organizations",
+    "title": "Non-Profit Organizations",
+    "category": "NGO & Government",
+    "icon": "💖",
+    "number": "66",
+    "summary": "Focused digital growth to reach communities, partners and supporters with clear, accessible communication.",
+    "challenge": "Building awareness and participation while communicating purpose, outcomes and ways to get involved.",
+    "channels": [
+      "Community-focused storytelling",
+      "Accessible campaign pages",
+      "Volunteer and partner outreach"
+    ],
+    "samplePlan": "A sample non-profit organizations growth plan could combine community-focused storytelling, accessible campaign pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-government-contractors",
+    "title": "Government Contractors",
+    "category": "NGO & Government",
+    "icon": "🏛️",
+    "number": "67",
+    "summary": "Focused digital growth to reach communities, partners and supporters with clear, accessible communication.",
+    "challenge": "Building awareness and participation while communicating purpose, outcomes and ways to get involved.",
+    "channels": [
+      "Community-focused storytelling",
+      "Accessible campaign pages",
+      "Volunteer and partner outreach"
+    ],
+    "samplePlan": "A sample government contractors growth plan could combine community-focused storytelling, accessible campaign pages and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-renewable-energy",
+    "title": "Renewable Energy",
+    "category": "Energy & Electronics",
+    "icon": "🌱",
+    "number": "68",
+    "summary": "Focused digital growth to help customers understand technical choices and find trusted providers.",
+    "challenge": "Explaining product or installation value and converting research into qualified consultations or sales.",
+    "channels": [
+      "Educational product content",
+      "Local and high-intent search",
+      "Quote and consultation funnels"
+    ],
+    "samplePlan": "A sample renewable energy growth plan could combine educational product content, local and high-intent search and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-solar-companies",
+    "title": "Solar Companies",
+    "category": "Energy & Electronics",
+    "icon": "☀️",
+    "number": "69",
+    "summary": "Focused digital growth to help customers understand technical choices and find trusted providers.",
+    "challenge": "Explaining product or installation value and converting research into qualified consultations or sales.",
+    "channels": [
+      "Educational product content",
+      "Local and high-intent search",
+      "Quote and consultation funnels"
+    ],
+    "samplePlan": "A sample solar companies growth plan could combine educational product content, local and high-intent search and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-electrical-contractors",
+    "title": "Electrical Contractors",
+    "category": "Energy & Electronics",
+    "icon": "⚡",
+    "number": "70",
+    "summary": "Focused digital growth to help customers understand technical choices and find trusted providers.",
+    "challenge": "Explaining product or installation value and converting research into qualified consultations or sales.",
+    "channels": [
+      "Educational product content",
+      "Local and high-intent search",
+      "Quote and consultation funnels"
+    ],
+    "samplePlan": "A sample electrical contractors growth plan could combine educational product content, local and high-intent search and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-electronics-manufacturers",
+    "title": "Electronics Manufacturers",
+    "category": "Energy & Electronics",
+    "icon": "🔌",
+    "number": "71",
+    "summary": "Focused digital growth to help customers understand technical choices and find trusted providers.",
+    "challenge": "Explaining product or installation value and converting research into qualified consultations or sales.",
+    "channels": [
+      "Educational product content",
+      "Local and high-intent search",
+      "Quote and consultation funnels"
+    ],
+    "samplePlan": "A sample electronics manufacturers growth plan could combine educational product content, local and high-intent search and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-home-services",
+    "title": "Home Services",
+    "category": "Home Services",
+    "icon": "🏠",
+    "number": "72",
+    "summary": "Focused digital growth to be easy to find when nearby customers need a reliable service.",
+    "challenge": "Winning local visibility and turning urgent searches into qualified calls and bookings.",
+    "channels": [
+      "Local search and service-area pages",
+      "Call and enquiry campaigns",
+      "Reviews and follow-up"
+    ],
+    "samplePlan": "A sample home services growth plan could combine local search and service-area pages, call and enquiry campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-cleaning-services",
+    "title": "Cleaning Services",
+    "category": "Home Services",
+    "icon": "🧹",
+    "number": "73",
+    "summary": "Focused digital growth to be easy to find when nearby customers need a reliable service.",
+    "challenge": "Winning local visibility and turning urgent searches into qualified calls and bookings.",
+    "channels": [
+      "Local search and service-area pages",
+      "Call and enquiry campaigns",
+      "Reviews and follow-up"
+    ],
+    "samplePlan": "A sample cleaning services growth plan could combine local search and service-area pages, call and enquiry campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-pest-control",
+    "title": "Pest Control",
+    "category": "Home Services",
+    "icon": "🐛",
+    "number": "74",
+    "summary": "Focused digital growth to be easy to find when nearby customers need a reliable service.",
+    "challenge": "Winning local visibility and turning urgent searches into qualified calls and bookings.",
+    "channels": [
+      "Local search and service-area pages",
+      "Call and enquiry campaigns",
+      "Reviews and follow-up"
+    ],
+    "samplePlan": "A sample pest control growth plan could combine local search and service-area pages, call and enquiry campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-security-services",
+    "title": "Security Services",
+    "category": "Home Services",
+    "icon": "🛡️",
+    "number": "75",
+    "summary": "Focused digital growth to be easy to find when nearby customers need a reliable service.",
+    "challenge": "Winning local visibility and turning urgent searches into qualified calls and bookings.",
+    "channels": [
+      "Local search and service-area pages",
+      "Call and enquiry campaigns",
+      "Reviews and follow-up"
+    ],
+    "samplePlan": "A sample security services growth plan could combine local search and service-area pages, call and enquiry campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-recruitment-agencies",
+    "title": "Recruitment Agencies",
+    "category": "HR & Consulting",
+    "icon": "👥",
+    "number": "76",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample recruitment agencies growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-hr-consulting",
+    "title": "HR Consulting",
+    "category": "HR & Consulting",
+    "icon": "📊",
+    "number": "77",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample hr consulting growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-staffing-companies",
+    "title": "Staffing Companies",
+    "category": "HR & Consulting",
+    "icon": "🤝",
+    "number": "78",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample staffing companies growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-business-consultants",
+    "title": "Business Consultants",
+    "category": "HR & Consulting",
+    "icon": "💼",
+    "number": "79",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample business consultants growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-bpo-companies",
+    "title": "BPO Companies",
+    "category": "HR & Consulting",
+    "icon": "🎧",
+    "number": "80",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample bpo companies growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-call-centers",
+    "title": "Call Centers",
+    "category": "HR & Consulting",
+    "icon": "📞",
+    "number": "81",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample call centers growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-franchise-businesses",
+    "title": "Franchise Businesses",
+    "category": "HR & Consulting",
+    "icon": "🏪",
+    "number": "82",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample franchise businesses growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-management-consulting",
+    "title": "Management Consulting",
+    "category": "HR & Consulting",
+    "icon": "📈",
+    "number": "83",
+    "summary": "Focused digital growth to show decision-makers how specialist expertise can solve a business need.",
+    "challenge": "Building authority and starting the right conversations in a relationship-led market.",
+    "channels": [
+      "Thought leadership and proof",
+      "LinkedIn and search campaigns",
+      "Lead qualification journeys"
+    ],
+    "samplePlan": "A sample management consulting growth plan could combine thought leadership and proof, linkedin and search campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-agriculture-companies",
+    "title": "Agriculture Companies",
+    "category": "Agriculture & Food",
+    "icon": "🌾",
+    "number": "84",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample agriculture companies growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-dairy-farms",
+    "title": "Dairy Farms",
+    "category": "Agriculture & Food",
+    "icon": "🐄",
+    "number": "85",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample dairy farms growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-poultry-farms",
+    "title": "Poultry Farms",
+    "category": "Agriculture & Food",
+    "icon": "🐔",
+    "number": "86",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample poultry farms growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-food-processing",
+    "title": "Food Processing",
+    "category": "Agriculture & Food",
+    "icon": "🥫",
+    "number": "87",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample food processing growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-chemical-companies",
+    "title": "Chemical Companies",
+    "category": "Agriculture & Food",
+    "icon": "🧪",
+    "number": "88",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample chemical companies growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  },
+  {
+    "slug": "marketing-for-organic-farms",
+    "title": "Organic Farms",
+    "category": "Agriculture & Food",
+    "icon": "🚜",
+    "number": "89",
+    "summary": "Focused digital growth to connect producers and suppliers with the buyers and communities they serve.",
+    "challenge": "Reaching the right market with a clear value story across seasonal and supply-chain realities.",
+    "channels": [
+      "Buyer and market education",
+      "Seasonal discovery campaigns",
+      "Distributor and enquiry outreach"
+    ],
+    "samplePlan": "A sample organic farms growth plan could combine buyer and market education, seasonal discovery campaigns and a clear enquiry journey. The right mix depends on your location, audience and goals."
+  }
+]

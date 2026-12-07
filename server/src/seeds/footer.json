@@ -1,0 +1,83 @@
+{
+  "key": "site-footer",
+  "brandName": "Digital Solution",
+  "tagline": "Building websites. Building brands. Growing businesses.",
+  "description": "We bring strategy, design and technology together to help businesses move forward.",
+  "email": "info@thedssolution.com",
+  "phone": "+91 88721 50361",
+  "secondaryEmail": "inquiry@thedssolution.com",
+  "secondaryPhone": "+91 9988051081",
+  "tertiaryPhone": "+1 (888) 765-2880",
+  "address": "E237AA, 203 Continental Tower, Sector 74, Industrial Area, Phase-8B, Mohali, Punjab 160055.",
+  "city": "Mohali",
+  "region": "Punjab",
+  "country": "India",
+  "hours": "Office hours: 9:00 AM–6:00 PM · Sunday off",
+  "ctaTitle": "Ready to grow your digital presence?",
+  "ctaText": "Tell us what you are working towards. We'll help you find a clear next step.",
+  "ctaButtonLabel": "Talk to our team",
+  "ctaButtonUrl": "/contact",
+  "exploreLinks": [
+    {
+      "name": "About",
+      "url": "/about-us"
+    },
+    {
+      "name": "Industries",
+      "url": "/industries"
+    },
+    {
+      "name": "Portfolio",
+      "url": "/portfolio"
+    },
+    {
+      "name": "Blog",
+      "url": "/blog"
+    },
+    {
+      "name": "SMM",
+      "url": "/smm"
+    },
+    {
+      "name": "Contact",
+      "url": "/contact"
+    }
+  ],
+  "serviceLinks": [
+    {
+      "name": "Search Engine Optimisation",
+      "url": "/services/seo"
+    },
+    {
+      "name": "Social Media Marketing",
+      "url": "/services/social-media-marketing"
+    },
+    {
+      "name": "Google Ads",
+      "url": "/services/google-ads"
+    },
+    {
+      "name": "Meta Ads",
+      "url": "/services/meta-ads"
+    },
+    {
+      "name": "Web Development",
+      "url": "/services/web-development"
+    },
+    {
+      "name": "Graphic Design",
+      "url": "/services/graphic-design"
+    }
+  ],
+  "legalLinks": [
+    {
+      "name": "Privacy Policy",
+      "url": "/privacy-policy"
+    },
+    {
+      "name": "Cancellation and Refund Policy",
+      "url": "/cancellation-and-refund-policy"
+    }
+  ],
+  "socialLinks": []
+}

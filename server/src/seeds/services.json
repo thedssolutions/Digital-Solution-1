@@ -1,0 +1,234 @@
+[
+  {
+    "slug": "seo",
+    "category": "Search Engine Rank",
+    "icon": "🔍",
+    "title": "Search Engine Optimisation",
+    "summary": "Build sustainable search visibility with a clear plan for technical health, useful content and relevant search intent.",
+    "capabilities": [
+      "Technical and on-page SEO reviews",
+      "Keyword and content planning",
+      "Measurement of organic visibility and enquiries"
+    ]
+  },
+  {
+    "slug": "social-media-marketing",
+    "category": "Social Growth",
+    "icon": "📱",
+    "title": "Social Media Marketing",
+    "price": "₹5,999–₹11,999/mo",
+    "summary": "Create a consistent social presence that gives your brand a recognisable voice and helps turn attention into conversations.",
+    "capabilities": [
+      "Platform and audience planning",
+      "Content calendars and creative direction",
+      "Community and performance reviews"
+    ]
+  },
+  {
+    "slug": "google-ads",
+    "category": "Paid Search",
+    "icon": "🎯",
+    "title": "Google Ads",
+    "summary": "Reach people actively searching for your products or services with carefully structured, measurable search campaigns.",
+    "capabilities": [
+      "Campaign and conversion setup",
+      "Search term and landing-page alignment",
+      "Ongoing budget and performance optimisation"
+    ]
+  },
+  {
+    "slug": "meta-ads",
+    "category": "Social Acquisition",
+    "icon": "📣",
+    "title": "Meta Ads",
+    "summary": "Use audience-focused campaigns across Facebook and Instagram to support awareness, lead generation and sales.",
+    "capabilities": [
+      "Campaign objectives and audience planning",
+      "Ad creative testing",
+      "Tracking and optimisation reviews"
+    ]
+  },
+  {
+    "slug": "web-development",
+    "category": "Web Development",
+    "icon": "💻",
+    "title": "Web Development",
+    "summary": "Deliver responsive websites that make it easier for visitors to understand your offer and take the next step.",
+    "capabilities": [
+      "Responsive, accessible page layouts",
+      "Content and conversion-focused structure",
+      "Performance and quality checks"
+    ]
+  },
+  {
+    "slug": "app-development",
+    "category": "App Development",
+    "icon": "📱",
+    "title": "App Development",
+    "summary": "Design and build mobile or web applications around your users, workflows and product goals.",
+    "capabilities": [
+      "Product discovery and feature planning",
+      "Responsive app design and development",
+      "Testing, launch support and future improvements"
+    ]
+  },
+  {
+    "slug": "digital-marketing",
+    "category": "Digital Marketing",
+    "icon": "📈",
+    "title": "Digital Marketing",
+    "summary": "Connect your website, search, social and paid campaigns through one practical growth plan.",
+    "capabilities": [
+      "Channel and audience strategy",
+      "Campaign planning and coordinated execution",
+      "Measurement, reporting and ongoing optimisation"
+    ]
+  },
+  {
+    "slug": "graphic-design",
+    "category": "Design & Branding",
+    "icon": "🎨",
+    "title": "Graphic Design",
+    "price": "₹200 onwards",
+    "summary": "Give campaigns and everyday communications a cohesive visual language that feels recognisable across channels.",
+    "capabilities": [
+      "Campaign and social creatives",
+      "Presentation and marketing collateral",
+      "Reusable visual templates"
+    ]
+  },
+  {
+    "slug": "ugc-reels-creator-marketing",
+    "category": "Viral Content",
+    "icon": "🎥",
+    "title": "UGC Reels & Creator Marketing",
+    "price": "₹2,100–₹5,100/campaign",
+    "summary": "Plan short-form creator content around clear briefs, authentic product stories and the formats your audience uses.",
+    "capabilities": [
+      "Creator and content concept planning",
+      "Briefs, scripts and deliverable coordination",
+      "Creative learnings for future campaigns"
+    ]
+  },
+  {
+    "slug": "dashboard-kpi-systems",
+    "category": "Data & Analytics",
+    "icon": "📊",
+    "title": "Dashboard & KPI Systems",
+    "price": "₹2,000–₹15,000",
+    "summary": "Bring key campaign and business measures into a practical reporting view that supports better decisions.",
+    "capabilities": [
+      "KPI definition and reporting requirements",
+      "Dashboard layout and data-source planning",
+      "Regular insight and action reviews"
+    ]
+  },
+  {
+    "slug": "whatsapp-marketing",
+    "category": "Direct Marketing",
+    "icon": "💬",
+    "title": "WhatsApp Marketing",
+    "summary": "Use permission-based messaging to support timely customer updates, useful conversations and follow-up.",
+    "capabilities": [
+      "Opt-in journey and message planning",
+      "Customer support and campaign workflows",
+      "Consent-conscious measurement"
+    ]
+  },
+  {
+    "slug": "email-marketing",
+    "category": "Retention & CRM",
+    "icon": "✉️",
+    "title": "Email Marketing",
+    "summary": "Build helpful email journeys that keep your audience informed and make follow-up more consistent.",
+    "capabilities": [
+      "Audience segments and lifecycle planning",
+      "Campaign and automation content",
+      "Deliverability and engagement reviews"
+    ]
+  },
+  {
+    "slug": "influencer-marketing",
+    "category": "Influencer Growth",
+    "icon": "🤝",
+    "title": "Influencer Marketing",
+    "summary": "Match creator partnerships to your brand, audience and campaign goals, with clear expectations from the start.",
+    "capabilities": [
+      "Creator research and shortlisting",
+      "Campaign briefs and coordination",
+      "Content and outcome reporting"
+    ]
+  },
+  {
+    "slug": "b2b-lead-generation",
+    "category": "B2B Acquisition",
+    "icon": "🚀",
+    "title": "B2B Lead Generation",
+    "summary": "Connect your business with relevant prospects through focused messaging, useful content and measurable acquisition.",
+    "capabilities": [
+      "Ideal customer and offer definition",
+      "Channel and landing-page planning",
+      "Lead quality and funnel reviews"
+    ]
+  },
+  {
+    "slug": "ecommerce-scaling",
+    "category": "Ecommerce Growth",
+    "icon": "🛍️",
+    "title": "E-commerce Growth",
+    "summary": "Improve the shopping journey from discovery to checkout with coordinated acquisition, merchandising and retention work.",
+    "capabilities": [
+      "Store and customer journey reviews",
+      "Product campaign and retention planning",
+      "Conversion and sales trend analysis"
+    ]
+  },
+  {
+    "slug": "cro",
+    "category": "CRO & Funnels",
+    "icon": "📈",
+    "title": "Conversion Rate Optimisation",
+    "summary": "Find and prioritise practical improvements that make key pages clearer and reduce friction in important user journeys.",
+    "capabilities": [
+      "Journey and page diagnostics",
+      "Evidence-led improvement hypotheses",
+      "Experiment planning and measurement"
+    ]
+  },
+  {
+    "slug": "local-seo",
+    "category": "Local Search",
+    "icon": "📍",
+    "title": "Local SEO",
+    "summary": "Make it easier for nearby customers to discover your business with accurate local information and useful location content.",
+    "capabilities": [
+      "Local presence and listing reviews",
+      "Location-page and content planning",
+      "Local visibility monitoring"
+    ]
+  },
+  {
+    "slug": "ai-automation-systems",
+    "category": "AI & Automation",
+    "icon": "🤖",
+    "title": "AI & Automation",
+    "summary": "Identify repeatable tasks where responsible automation can reduce manual work while keeping people in control.",
+    "capabilities": [
+      "Workflow discovery and prioritisation",
+      "Practical automation design",
+      "Testing, handover and improvement"
+    ]
+  },
+  {
+    "slug": "brand-identity-design",
+    "category": "Design & Branding",
+    "icon": "✳️",
+    "title": "Brand Identity Design",
+    "summary": "Build a coherent identity system that helps your business communicate with clarity across digital and print touchpoints.",
+    "capabilities": [
+      "Visual direction and identity elements",
+      "Typography, colour and usage guidance",
+      "Brand-ready marketing assets"
+    ]
+  }
+]

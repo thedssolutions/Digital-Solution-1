@@ -1,0 +1,558 @@
+[
+  {
+    "path": "/",
+    "label": "Home page"
+  },
+  {
+    "path": "/about",
+    "label": "About"
+  },
+  {
+    "path": "/about-us",
+    "label": "About us"
+  },
+  {
+    "path": "/app-development",
+    "label": "App Development"
+  },
+  {
+    "path": "/blog",
+    "label": "Blog"
+  },
+  {
+    "path": "/blog/human-touch-ai-marketing",
+    "label": "Human Touch Ai Marketing"
+  },
+  {
+    "path": "/blog/post-1",
+    "label": "Post 1"
+  },
+  {
+    "path": "/blog/post-2",
+    "label": "Post 2"
+  },
+  {
+    "path": "/blog/post-3",
+    "label": "Post 3"
+  },
+  {
+    "path": "/blog/post-4",
+    "label": "Post 4"
+  },
+  {
+    "path": "/blog/post-5",
+    "label": "Post 5"
+  },
+  {
+    "path": "/blog/post-6",
+    "label": "Post 6"
+  },
+  {
+    "path": "/blogs",
+    "label": "Blogs alias"
+  },
+  {
+    "path": "/cancellation-and-refund-policy",
+    "label": "Cancellation And Refund Policy"
+  },
+  {
+    "path": "/contact",
+    "label": "Contact"
+  },
+  {
+    "path": "/contact-us",
+    "label": "Contact us"
+  },
+  {
+    "path": "/creatives",
+    "label": "Creatives"
+  },
+  {
+    "path": "/digital-marketing",
+    "label": "Digital marketing"
+  },
+  {
+    "path": "/faqs",
+    "label": "Faqs"
+  },
+  {
+    "path": "/graphic-design",
+    "label": "Graphic design"
+  },
+  {
+    "path": "/industries",
+    "label": "Industries"
+  },
+  {
+    "path": "/industries/marketing-for-accounting-firms",
+    "label": "Industry: Accounting Firms"
+  },
+  {
+    "path": "/industries/marketing-for-advertising-agencies",
+    "label": "Industry: Advertising Agencies"
+  },
+  {
+    "path": "/industries/marketing-for-agriculture-companies",
+    "label": "Industry: Agriculture Companies"
+  },
+  {
+    "path": "/industries/marketing-for-apparel-manufacturers",
+    "label": "Industry: Apparel Manufacturers"
+  },
+  {
+    "path": "/industries/marketing-for-architecture-firms",
+    "label": "Industry: Architecture Firms"
+  },
+  {
+    "path": "/industries/marketing-for-auto-service-centers",
+    "label": "Industry: Auto Service Centers"
+  },
+  {
+    "path": "/industries/marketing-for-automobile-dealers",
+    "label": "Industry: Automobile Dealers"
+  },
+  {
+    "path": "/industries/marketing-for-bakeries",
+    "label": "Industry: Bakeries"
+  },
+  {
+    "path": "/industries/marketing-for-banks",
+    "label": "Industry: Banks"
+  },
+  {
+    "path": "/industries/marketing-for-beauty-and-cosmetics",
+    "label": "Industry: Beauty & Cosmetics"
+  },
+  {
+    "path": "/industries/marketing-for-bpo-companies",
+    "label": "Industry: BPO Companies"
+  },
+  {
+    "path": "/industries/marketing-for-business-consultants",
+    "label": "Industry: Business Consultants"
+  },
+  {
+    "path": "/industries/marketing-for-ca-firms",
+    "label": "Industry: CA Firms"
+  },
+  {
+    "path": "/industries/marketing-for-cafes",
+    "label": "Industry: Cafes"
+  },
+  {
+    "path": "/industries/marketing-for-call-centers",
+    "label": "Industry: Call Centers"
+  },
+  {
+    "path": "/industries/marketing-for-catering-services",
+    "label": "Industry: Catering Services"
+  },
+  {
+    "path": "/industries/marketing-for-chemical-companies",
+    "label": "Industry: Chemical Companies"
+  },
+  {
+    "path": "/industries/marketing-for-cleaning-services",
+    "label": "Industry: Cleaning Services"
+  },
+  {
+    "path": "/industries/marketing-for-clinics",
+    "label": "Industry: Clinics"
+  },
+  {
+    "path": "/industries/marketing-for-cloud-kitchens",
+    "label": "Industry: Cloud Kitchens"
+  },
+  {
+    "path": "/industries/marketing-for-coaching-institutes",
+    "label": "Industry: Coaching Institutes"
+  },
+  {
+    "path": "/industries/marketing-for-colleges",
+    "label": "Industry: Colleges"
+  },
+  {
+    "path": "/industries/marketing-for-construction-companies",
+    "label": "Industry: Construction Companies"
+  },
+  {
+    "path": "/industries/marketing-for-cybersecurity",
+    "label": "Industry: Cybersecurity"
+  },
+  {
+    "path": "/industries/marketing-for-dairy-farms",
+    "label": "Industry: Dairy Farms"
+  },
+  {
+    "path": "/industries/marketing-for-dental-clinics",
+    "label": "Industry: Dental Clinics"
+  },
+  {
+    "path": "/industries/marketing-for-dermatology-clinics",
+    "label": "Industry: Dermatology Clinics"
+  },
+  {
+    "path": "/industries/marketing-for-diagnostic-centers",
+    "label": "Industry: Diagnostic Centers"
+  },
+  {
+    "path": "/industries/marketing-for-digital-marketing-agencies",
+    "label": "Industry: Digital Marketing Agencies"
+  },
+  {
+    "path": "/industries/marketing-for-edtech-companies",
+    "label": "Industry: EdTech Companies"
+  },
+  {
+    "path": "/industries/marketing-for-electrical-contractors",
+    "label": "Industry: Electrical Contractors"
+  },
+  {
+    "path": "/industries/marketing-for-electronics-manufacturers",
+    "label": "Industry: Electronics Manufacturers"
+  },
+  {
+    "path": "/industries/marketing-for-event-management",
+    "label": "Industry: Event Management"
+  },
+  {
+    "path": "/industries/marketing-for-fashion-brands",
+    "label": "Industry: Fashion Brands"
+  },
+  {
+    "path": "/industries/marketing-for-fintech-startups",
+    "label": "Industry: FinTech Startups"
+  },
+  {
+    "path": "/industries/marketing-for-fitness-centers",
+    "label": "Industry: Fitness Centers"
+  },
+  {
+    "path": "/industries/marketing-for-food-processing",
+    "label": "Industry: Food Processing"
+  },
+  {
+    "path": "/industries/marketing-for-franchise-businesses",
+    "label": "Industry: Franchise Businesses"
+  },
+  {
+    "path": "/industries/marketing-for-government-contractors",
+    "label": "Industry: Government Contractors"
+  },
+  {
+    "path": "/industries/marketing-for-gyms",
+    "label": "Industry: Gyms"
+  },
+  {
+    "path": "/industries/marketing-for-home-services",
+    "label": "Industry: Home Services"
+  },
+  {
+    "path": "/industries/marketing-for-homestays",
+    "label": "Industry: Homestays"
+  },
+  {
+    "path": "/industries/marketing-for-hospitals",
+    "label": "Industry: Hospitals"
+  },
+  {
+    "path": "/industries/marketing-for-hotels",
+    "label": "Industry: Hotels"
+  },
+  {
+    "path": "/industries/marketing-for-hr-consulting",
+    "label": "Industry: HR Consulting"
+  },
+  {
+    "path": "/industries/marketing-for-industrial-equipment",
+    "label": "Industry: Industrial Equipment"
+  },
+  {
+    "path": "/industries/marketing-for-insurance-companies",
+    "label": "Industry: Insurance Companies"
+  },
+  {
+    "path": "/industries/marketing-for-interior-designers",
+    "label": "Industry: Interior Designers"
+  },
+  {
+    "path": "/industries/marketing-for-investment-firms",
+    "label": "Industry: Investment Firms"
+  },
+  {
+    "path": "/industries/marketing-for-it-companies",
+    "label": "Industry: IT Companies"
+  },
+  {
+    "path": "/industries/marketing-for-jewelry-stores",
+    "label": "Industry: Jewelry Stores"
+  },
+  {
+    "path": "/industries/marketing-for-law-firms",
+    "label": "Industry: Law Firms"
+  },
+  {
+    "path": "/industries/marketing-for-legal-consultants",
+    "label": "Industry: Legal Consultants"
+  },
+  {
+    "path": "/industries/marketing-for-logistics-companies",
+    "label": "Industry: Logistics Companies"
+  },
+  {
+    "path": "/industries/marketing-for-management-consulting",
+    "label": "Industry: Management Consulting"
+  },
+  {
+    "path": "/industries/marketing-for-manufacturing-companies",
+    "label": "Industry: Manufacturing Companies"
+  },
+  {
+    "path": "/industries/marketing-for-media-companies",
+    "label": "Industry: Media Companies"
+  },
+  {
+    "path": "/industries/marketing-for-medical-equipment-suppliers",
+    "label": "Industry: Medical Equipment Suppliers"
+  },
+  {
+    "path": "/industries/marketing-for-news-and-publishing",
+    "label": "Industry: News & Publishing"
+  },
+  {
+    "path": "/industries/marketing-for-ngos",
+    "label": "Industry: NGOs"
+  },
+  {
+    "path": "/industries/marketing-for-non-profit-organizations",
+    "label": "Industry: Non-Profit Organizations"
+  },
+  {
+    "path": "/industries/marketing-for-organic-farms",
+    "label": "Industry: Organic Farms"
+  },
+  {
+    "path": "/industries/marketing-for-pest-control",
+    "label": "Industry: Pest Control"
+  },
+  {
+    "path": "/industries/marketing-for-pharmaceutical-companies",
+    "label": "Industry: Pharmaceutical Companies"
+  },
+  {
+    "path": "/industries/marketing-for-photography-studios",
+    "label": "Industry: Photography Studios"
+  },
+  {
+    "path": "/industries/marketing-for-poultry-farms",
+    "label": "Industry: Poultry Farms"
+  },
+  {
+    "path": "/industries/marketing-for-property-consultants",
+    "label": "Industry: Property Consultants"
+  },
+  {
+    "path": "/industries/marketing-for-recruitment-agencies",
+    "label": "Industry: Recruitment Agencies"
+  },
+  {
+    "path": "/industries/marketing-for-renewable-energy",
+    "label": "Industry: Renewable Energy"
+  },
+  {
+    "path": "/industries/marketing-for-resorts",
+    "label": "Industry: Resorts"
+  },
+  {
+    "path": "/industries/marketing-for-restaurants",
+    "label": "Industry: Restaurants"
+  },
+  {
+    "path": "/industries/marketing-for-retail-stores",
+    "label": "Industry: Retail Stores"
+  },
+  {
+    "path": "/industries/marketing-for-saas-companies",
+    "label": "Industry: SaaS Companies"
+  },
+  {
+    "path": "/industries/marketing-for-salons",
+    "label": "Industry: Salons"
+  },
+  {
+    "path": "/industries/marketing-for-schools",
+    "label": "Industry: Schools"
+  },
+  {
+    "path": "/industries/marketing-for-security-services",
+    "label": "Industry: Security Services"
+  },
+  {
+    "path": "/industries/marketing-for-software-development",
+    "label": "Industry: Software Development"
+  },
+  {
+    "path": "/industries/marketing-for-solar-companies",
+    "label": "Industry: Solar Companies"
+  },
+  {
+    "path": "/industries/marketing-for-spas-and-wellness",
+    "label": "Industry: Spas & Wellness"
+  },
+  {
+    "path": "/industries/marketing-for-sports-academies",
+    "label": "Industry: Sports Academies"
+  },
+  {
+    "path": "/industries/marketing-for-staffing-companies",
+    "label": "Industry: Staffing Companies"
+  },
+  {
+    "path": "/industries/marketing-for-telecommunications",
+    "label": "Industry: Telecommunications"
+  },
+  {
+    "path": "/industries/marketing-for-tour-operators",
+    "label": "Industry: Tour Operators"
+  },
+  {
+    "path": "/industries/marketing-for-transportation-services",
+    "label": "Industry: Transportation Services"
+  },
+  {
+    "path": "/industries/marketing-for-travel-agencies",
+    "label": "Industry: Travel Agencies"
+  },
+  {
+    "path": "/industries/marketing-for-universities",
+    "label": "Industry: Universities"
+  },
+  {
+    "path": "/industries/marketing-for-warehousing",
+    "label": "Industry: Warehousing"
+  },
+  {
+    "path": "/industries/marketing-for-wedding-planners",
+    "label": "Industry: Wedding Planners"
+  },
+  {
+    "path": "/industries/marketing-for-yoga-studios",
+    "label": "Industry: Yoga Studios"
+  },
+  {
+    "path": "/influencer-marketing",
+    "label": "Influencer Marketing"
+  },
+  {
+    "path": "/legal",
+    "label": "Legal"
+  },
+  {
+    "path": "/paid-social-ads",
+    "label": "Paid Social Ads"
+  },
+  {
+    "path": "/portfolio",
+    "label": "Portfolio"
+  },
+  {
+    "path": "/ppc-services",
+    "label": "Ppc Services"
+  },
+  {
+    "path": "/pricing",
+    "label": "Pricing"
+  },
+  {
+    "path": "/privacy-policy",
+    "label": "Privacy Policy"
+  },
+  {
+    "path": "/services",
+    "label": "Services"
+  },
+  {
+    "path": "/services/ai-automation-systems",
+    "label": "Service: Ai Automation Systems"
+  },
+  {
+    "path": "/services/b2b-lead-generation",
+    "label": "Service: B2B Lead Generation"
+  },
+  {
+    "path": "/services/brand-identity-design",
+    "label": "Service: Brand Identity Design"
+  },
+  {
+    "path": "/services/cro",
+    "label": "Service: Cro"
+  },
+  {
+    "path": "/services/dashboard-kpi-systems",
+    "label": "Service: Dashboard Kpi Systems"
+  },
+  {
+    "path": "/services/ecommerce-scaling",
+    "label": "Service: Ecommerce Scaling"
+  },
+  {
+    "path": "/services/email-marketing",
+    "label": "Service: Email Marketing"
+  },
+  {
+    "path": "/services/google-ads",
+    "label": "Service: Google Ads"
+  },
+  {
+    "path": "/services/graphic-design",
+    "label": "Service: Graphic Design"
+  },
+  {
+    "path": "/services/influencer-marketing",
+    "label": "Service: Influencer Marketing"
+  },
+  {
+    "path": "/services/local-seo",
+    "label": "Service: Local Seo"
+  },
+  {
+    "path": "/services/meta-ads",
+    "label": "Service: Meta Ads"
+  },
+  {
+    "path": "/services/seo",
+    "label": "Service: Seo"
+  },
+  {
+    "path": "/services/social-media-marketing",
+    "label": "Service: Social Media Marketing"
+  },
+  {
+    "path": "/services/ugc-reels-creator-marketing",
+    "label": "Service: Ugc Reels Creator Marketing"
+  },
+  {
+    "path": "/services/web-development",
+    "label": "Service: Web Development"
+  },
+  {
+    "path": "/services/whatsapp-marketing",
+    "label": "Service: Whatsapp Marketing"
+  },
+  {
+    "path": "/smm",
+    "label": "Social media marketing"
+  },
+  {
+    "path": "/social-media-management",
+    "label": "Social Media Management"
+  },
+  {
+    "path": "/tools",
+    "label": "Tools"
+  },
+  {
+    "path": "/website-and-ui-ux-design",
+    "label": "Website And Ui Ux Design"
+  }
+]

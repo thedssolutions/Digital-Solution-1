@@ -1,0 +1,117 @@
+{
+  "categories": [
+    "Intellectual Property",
+    "Business Setup",
+    "Contracts & Compliance",
+    "Disputes & Advisory"
+  ],
+  "topics": [
+    "Trademark",
+    "Patent",
+    "Copyright",
+    "Company setup",
+    "Contracts",
+    "Compliance",
+    "Disputes"
+  ],
+  "services": [
+    {
+      "title": "Trademark Search & Filing",
+      "category": "Intellectual Property",
+      "icon": "™",
+      "summary": "Explore name and brand protection options, from an initial search to a clear filing plan.",
+      "tags": ["Trademark", "Brand", "IP"]
+    },
+    {
+      "title": "Patent Guidance",
+      "category": "Intellectual Property",
+      "icon": "✳",
+      "summary": "Understand the early steps, documents and questions involved in protecting an invention.",
+      "tags": ["Patent", "Invention", "IP"]
+    },
+    {
+      "title": "Copyright & Creative Work",
+      "category": "Intellectual Property",
+      "icon": "©",
+      "summary": "Get practical direction for protecting original content, creative work and ownership terms.",
+      "tags": ["Copyright", "Creative", "IP"]
+    },
+    {
+      "title": "Design Protection",
+      "category": "Intellectual Property",
+      "icon": "◇",
+      "summary": "Review the considerations for protecting distinctive product and visual designs.",
+      "tags": ["Design", "Product", "IP"]
+    },
+    {
+      "title": "IP Portfolio Advisory",
+      "category": "Intellectual Property",
+      "icon": "◈",
+      "summary": "Map the intellectual property your business relies on and plan sensible next steps.",
+      "tags": ["IP", "Portfolio", "Advisory"]
+    },
+    {
+      "title": "Company Incorporation",
+      "category": "Business Setup",
+      "icon": "▦",
+      "summary": "Get oriented around business structures, setup requirements and incorporation steps.",
+      "tags": ["Company setup", "Startup", "Business"]
+    },
+    {
+      "title": "Founder & Shareholder Agreements",
+      "category": "Business Setup",
+      "icon": "♧",
+      "summary": "Clarify roles, responsibilities and key terms between founders and shareholders.",
+      "tags": ["Founders", "Agreement", "Business"]
+    },
+    {
+      "title": "Corporate Governance Support",
+      "category": "Business Setup",
+      "icon": "⌂",
+      "summary": "Build a clearer view of company decision-making, records and governance routines.",
+      "tags": ["Governance", "Company", "Business"]
+    },
+    {
+      "title": "Commercial Contract Review",
+      "category": "Contracts & Compliance",
+      "icon": "▤",
+      "summary": "Review important business terms, responsibilities and practical points before signing.",
+      "tags": ["Contracts", "Review", "Business"]
+    },
+    {
+      "title": "Business Agreements",
+      "category": "Contracts & Compliance",
+      "icon": "⇄",
+      "summary": "Get help organizing agreements with clients, vendors, partners and collaborators.",
+      "tags": ["Contracts", "Agreements", "Business"]
+    },
+    {
+      "title": "Compliance & Documentation",
+      "category": "Contracts & Compliance",
+      "icon": "✓",
+      "summary": "Identify documentation and compliance questions that matter to your business context.",
+      "tags": ["Compliance", "Documents", "Business"]
+    },
+    {
+      "title": "Negotiation & Dispute Support",
+      "category": "Disputes & Advisory",
+      "icon": "⚖",
+      "summary": "Talk through a business disagreement and understand possible paths toward resolution.",
+      "tags": ["Disputes", "Negotiation", "Advisory"]
+    }
+  ],
+  "policies": [
+    {
+      "title": "Privacy Policy",
+      "description": "Learn how information is handled when you browse the site or contact DS Solution.",
+      "href": "/privacy-policy",
+      "icon": "◉"
+    },
+    {
+      "title": "Cancellation and Refund Policy",
+      "description": "Understand how cancellation and refund requests are handled for services.",
+      "href": "/cancellation-and-refund-policy",
+      "icon": "↺"
+    }
+  ]
+}

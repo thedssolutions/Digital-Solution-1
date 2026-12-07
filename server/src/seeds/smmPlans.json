@@ -1,0 +1,61 @@
+{
+  "title": "Social media management plans",
+  "data": {
+    "heading": "Choose a social media plan for your next stage",
+    "description": "Clear starting scopes for different stages of social growth. We'll confirm your channel mix and deliverables before kickoff.",
+    "plans": [
+      {
+        "title": "Starter",
+        "description": "A steady, professional presence across your core channels.",
+        "price": "₹5,999",
+        "billing_period": "/month",
+        "button_label": "Choose Starter",
+        "button_url": "/contact",
+        "is_featured": false,
+        "features": [
+          { "label": "2 social platforms", "included": true },
+          { "label": "12 posts each month", "included": true },
+          { "label": "3 edited reels", "included": true },
+          { "label": "1 festival creative", "included": true },
+          { "label": "Monthly performance report", "included": true }
+        ]
+      },
+      {
+        "title": "Growth",
+        "description": "More content and a stronger rhythm for active growth.",
+        "price": "₹7,999",
+        "billing_period": "/month",
+        "button_label": "Choose Growth",
+        "button_url": "/contact",
+        "is_featured": true,
+        "offer_text": "MOST POPULAR",
+        "features": [
+          { "label": "3 social platforms", "included": true },
+          { "label": "20 posts each month", "included": true },
+          { "label": "8 edited reels", "included": true },
+          { "label": "3 festival creatives", "included": true },
+          { "label": "Meta Ads setup", "included": true },
+          { "label": "Monthly strategy call", "included": true }
+        ]
+      },
+      {
+        "title": "Scale",
+        "description": "Broader channel coverage with deeper campaign support.",
+        "price": "₹11,999",
+        "billing_period": "/month",
+        "button_label": "Choose Scale",
+        "button_url": "/contact",
+        "is_featured": false,
+        "features": [
+          { "label": "4 social platforms", "included": true },
+          { "label": "30 posts each month", "included": true },
+          { "label": "12 edited reels", "included": true },
+          { "label": "6 festival creatives", "included": true },
+          { "label": "Meta Ads management", "included": true },
+          { "label": "Google Business Profile support", "included": true },
+          { "label": "Weekly performance update", "included": true }
+        ]
+      }
+    ]
+  }
+}

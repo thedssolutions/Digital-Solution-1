@@ -1,0 +1,37 @@
+{
+  "pillars": [
+    {
+      "icon": "✦",
+      "title": "Content with a point of view",
+      "text": "Campaign themes, captions and visuals shaped to sound and look like your brand."
+    },
+    {
+      "icon": "◉",
+      "title": "A consistent publishing rhythm",
+      "text": "A practical calendar that helps your team show up consistently across chosen channels."
+    },
+    {
+      "icon": "↗",
+      "title": "Learning that guides the next move",
+      "text": "Clear reporting on reach, engagement and enquiries, with useful next actions."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Which platforms can you manage?",
+      "answer": "Plans can cover Instagram, Facebook, LinkedIn and YouTube. We choose the right mix together based on your audience and goals."
+    },
+    {
+      "question": "Can I choose a custom scope?",
+      "answer": "Yes. If you need a different channel mix or content volume, we can discuss a tailored scope before work begins."
+    },
+    {
+      "question": "Are advertising costs included?",
+      "answer": "Ad spend is separate from the monthly service fee unless a written proposal states otherwise."
+    },
+    {
+      "question": "How do we get started?",
+      "answer": "Share your business goals, current channels and preferred plan. We will confirm the scope, access and first content calendar with you."
+    }
+  ]
+}
