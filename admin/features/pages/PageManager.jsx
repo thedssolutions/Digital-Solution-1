@@ -8,7 +8,7 @@ const CLIENT_SITE = (
 ).replace(/\/$/, "");
 const CLIENT_ORIGIN = new URL(CLIENT_SITE).origin;
 const CMS_API = (
-  process.env.NEXT_PUBLIC_CMS_API_URL || "https://digital-solution-1-h8nk.onrender.com/api"
+  process.env.NEXT_PUBLIC_CMS_API_URL || "https://api.thedssolution.com/api"
 ).replace(/\/$/, "");
 const blankPage = (path, label) => ({
   path,
