@@ -7,9 +7,13 @@ const CLIENT_SITE = (
   process.env.NEXT_PUBLIC_CLIENT_SITE_URL || "https://www.thedssolution.com"
 ).replace(/\/$/, "");
 const CLIENT_ORIGIN = new URL(CLIENT_SITE).origin;
-const CMS_API = (
-  process.env.NEXT_PUBLIC_CMS_API_URL || "https://api.thedssolution.com/api"
-).replace(/\/$/, "");
+const CMS_API = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+const getCmsApiOrigin = () => {
+  if (!CMS_API) {
+    throw new Error("NEXT_PUBLIC_CMS_API_URL is not configured.");
+  }
+  return new URL(CMS_API).origin;
+};
 const blankPage = (path, label) => ({
   path,
   label,
@@ -257,7 +261,7 @@ export default function PageManager({
         method: "POST",
         body: formData,
       });
-      onUploaded(new URL(result.url, new URL(CMS_API).origin).toString());
+      onUploaded(new URL(result.url, getCmsApiOrigin()).toString());
       setNotice("Image uploaded. Save changes to publish it.");
     } catch (issue) {
       setError(issue.message);
