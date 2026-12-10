@@ -3,6 +3,61 @@ import { getContent, getContentCollection } from "@/lib/nextContent";
 
 const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
 
+function normalizeFirstPartyUrl(value) {
+  try {
+    const url = new URL(value);
+    if (
+      url.hostname !== "thedssolution.com" &&
+      url.hostname !== "www.thedssolution.com"
+    ) {
+      return value;
+    }
+
+    url.protocol = "https:";
+    url.hostname = "www.thedssolution.com";
+    if (
+      url.pathname.toLowerCase() === "/seo-services" ||
+      url.pathname.toLowerCase() === "/seo-services/"
+    ) {
+      url.pathname = "/services/seo";
+    } else if (url.pathname.toLowerCase().startsWith("/seo-services/")) {
+      url.pathname = `/services${url.pathname.slice("/seo-services".length)}`;
+    }
+    return url.toString();
+  } catch {
+    return value;
+  }
+}
+
+function normalizeBlogContent(content) {
+  const withValidAnchorHrefs = content.replace(
+    /(<a\b[^>]*\bhref\s*=\s*)(["'])(.*?)\2/gi,
+    (_match, prefix, quote, href) => {
+      const markdownLink = href.match(
+        /^\[(https?:\/\/[^\]]+)\]\((https?:\/\/[^)]+)\)$/i,
+      );
+      return `${prefix}${quote}${normalizeFirstPartyUrl(
+        markdownLink ? markdownLink[2] : href,
+      )}${quote}`;
+    },
+  );
+  return withValidAnchorHrefs.replace(
+    /http:\/\/(?:www\.)?thedssolution\.com/gi,
+    "https://www.thedssolution.com",
+  );
+}
+
+function normalizePostBody(post) {
+  return { ...post, body: normalizeBlogContent(post.body || "") };
+}
+
+async function getLocalPosts(slug) {
+  const posts = slug
+    ? [await getContent("blog", slug)]
+    : await getContentCollection("blog");
+  return posts.map(normalizePostBody);
+}
+
 function toPost(item, { includeContent = false } = {}) {
   if (
     !item ||
@@ -33,9 +88,7 @@ function toPost(item, { includeContent = false } = {}) {
 async function requestBlog(slug) {
   if (!apiUrl) {
     console.warn("Blog API URL is not configured; using local blog content.");
-    return slug
-      ? [await getContent("blog", slug)]
-      : getContentCollection("blog");
+    return getLocalPosts(slug);
   }
 
   const url = new URL(`${apiUrl}/blog`);
@@ -49,9 +102,7 @@ async function requestBlog(slug) {
     });
   } catch {
     console.warn("Blog API is unavailable; using local blog content.");
-    return slug
-      ? [await getContent("blog", slug)]
-      : getContentCollection("blog");
+    return getLocalPosts(slug);
   }
   if (!response.ok) throw new Error(`Blog API returned ${response.status}`);
   const payload = await response.json();
@@ -59,7 +110,7 @@ async function requestBlog(slug) {
     throw new Error("Blog API returned an invalid posts collection.");
   }
   return payload.items.map((item) =>
-    toPost(item, { includeContent: Boolean(slug) }),
+    normalizePostBody(toPost(item, { includeContent: Boolean(slug) })),
   );
 }
 

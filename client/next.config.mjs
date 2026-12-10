@@ -4,6 +4,8 @@ const nextConfig = {
   output: "standalone",
   poweredByHeader: false,
   compress: true,
+  htmlLimitedBots:
+    /Mediapartners-Google|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Googlebot|Google-InspectionTool|Screaming Frog|Sitebulb|AhrefsBot|SemrushBot/i,
   experimental: {
     optimizePackageImports: ["react-icons"],
   },

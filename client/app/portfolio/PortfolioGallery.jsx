@@ -34,7 +34,7 @@ const tw = {
   pjTitle: "mt-3 font-[family-name:var(--font-space-grotesk)] text-[clamp(32px,4.4vw,54px)] font-extrabold tracking-[-.02em]",
   tabs: "mt-6 flex flex-wrap gap-2.5",
   chip: "min-h-11 rounded-full border border-[var(--ds-border)] bg-[var(--ds-surface)] px-[18px] py-[9px] text-sm font-medium text-[var(--ds-strong)] transition hover:border-[var(--ds-primary)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--ds-primary)]",
-  chipOn: "border-[var(--ds-primary)] bg-[var(--ds-primary)] !text-white",
+  chipOn: "border-[var(--ds-primary)] bg-primary text-on-accent",
   grid: "grid grid-cols-1 gap-x-5 gap-y-7 py-7 min-[441px]:grid-cols-2 min-[701px]:grid-cols-3",
   adsGrid: "grid-cols-1 min-[441px]:grid-cols-2 min-[701px]:grid-cols-3 min-[1061px]:grid-cols-4",
   card: "min-w-0 transition duration-300 hover:-translate-y-1",

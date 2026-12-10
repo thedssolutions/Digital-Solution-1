@@ -3,9 +3,36 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { useAdminAuth } from "../../components/auth/AdminAuthProvider";
 
-const CLIENT_SITE = (
-  process.env.NEXT_PUBLIC_CLIENT_SITE_URL || "https://www.thedssolution.com"
-).replace(/\/+$/, "");
+const DEFAULT_CLIENT_SITE = "https://www.thedssolution.com";
+function normalizePublicUrl(value) {
+  if (typeof value !== "string" || !value.trim()) return value || "";
+  try {
+    const url = new URL(value.trim());
+    if (
+      url.hostname === "thedssolution.com" ||
+      url.hostname === "www.thedssolution.com"
+    ) {
+      url.protocol = "https:";
+      url.hostname = "www.thedssolution.com";
+    }
+    return url.toString();
+  } catch {
+    return value;
+  }
+}
+
+function normalizeSiteUrl(value) {
+  const normalized = normalizePublicUrl(value || DEFAULT_CLIENT_SITE);
+  try {
+    return new URL(normalized).origin;
+  } catch {
+    return normalized;
+  }
+}
+
+const CLIENT_SITE = normalizeSiteUrl(
+  process.env.NEXT_PUBLIC_CLIENT_SITE_URL || DEFAULT_CLIENT_SITE,
+);
 const PAGE_SIZE = 100;
 const pageSections = [
   { id: "services", label: "Services", icon: "◇" },
@@ -104,6 +131,7 @@ function formPage(page) {
   return {
     ...blankPage,
     ...page,
+    canonicalUrl: normalizePublicUrl(page.canonicalUrl),
     lastmod: page.lastmod
       ? new Date(page.lastmod).toISOString().slice(0, 10)
       : "",
@@ -306,7 +334,11 @@ export default function SeoManager() {
     request("/admin/seo/settings")
       .then((data) => {
         if (active && data.settings) {
-          setSettings({ ...blankSettings, ...data.settings });
+          setSettings({
+            ...blankSettings,
+            ...data.settings,
+            siteUrl: normalizeSiteUrl(data.settings.siteUrl || CLIENT_SITE),
+          });
         }
       })
       .catch((error) => {
@@ -374,7 +406,7 @@ export default function SeoManager() {
       const data = await request("/seo/sitemap");
       if (!data.siteUrl || !Array.isArray(data.urls))
         throw new Error("Sitemap preview returned an invalid response.");
-      setSitemap(data);
+      setSitemap({ ...data, siteUrl: normalizeSiteUrl(data.siteUrl) });
     } finally {
       setSitemapLoading(false);
     }
@@ -437,10 +469,15 @@ export default function SeoManager() {
         method: "PUT",
         body: JSON.stringify({
           ...settings,
+          siteUrl: normalizeSiteUrl(settings.siteUrl),
           globalSchemaJson: settings.globalSchemaJson || "[]",
         }),
       });
-      setSettings({ ...blankSettings, ...result.settings });
+      setSettings({
+        ...blankSettings,
+        ...result.settings,
+        siteUrl: normalizeSiteUrl(result.settings.siteUrl || CLIENT_SITE),
+      });
       setFeedback(
         result.revalidation?.ok
           ? { kind: "success", text: "SEO settings saved and the site cache was refreshed." }
@@ -467,6 +504,7 @@ export default function SeoManager() {
     try {
       const payload = {
         ...pageForm,
+        canonicalUrl: normalizePublicUrl(pageForm.canonicalUrl),
         schemaJson: pageForm.schemaJson || "[]",
         lastmod: pageForm.lastmod
           ? new Date(`${pageForm.lastmod}T00:00:00.000Z`).toISOString()

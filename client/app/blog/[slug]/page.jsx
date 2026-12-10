@@ -21,6 +21,66 @@ function formatDate(value) {
   );
 }
 
+const defaultBlogImage =
+  "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359223/digital-solution/assets/client/images/blog/featured-cover.png";
+
+function normalizeBlogImageUrl(value) {
+  if (typeof value !== "string" || !value.trim()) return "";
+  try {
+    const url = new URL(value.trim(), "https://www.thedssolution.com");
+    if (
+      url.hostname === "thedssolution.com" ||
+      url.hostname === "www.thedssolution.com"
+    ) {
+      if (url.protocol === "http:") url.protocol = "https:";
+      url.hostname = "www.thedssolution.com";
+      if (url.pathname.startsWith("/images/blog/imported/")) return "";
+    }
+    return url.href;
+  } catch {
+    return "";
+  }
+}
+
+function normalizeBlogBody(html, posts, currentPost) {
+  const imagesBySlug = new Map(
+    posts.map((entry) => [entry.id, normalizeBlogImageUrl(entry.data.image)]),
+  );
+  const fallbackImage =
+    normalizeBlogImageUrl(currentPost.data.image) || defaultBlogImage;
+
+  return html
+    .replace(
+      /(<img\b[^>]*\bsrc\s*=\s*)(["'])([^"']+)\2/gi,
+      (match, prefix, quote, src) => {
+        let url;
+        try {
+          url = new URL(src, "https://www.thedssolution.com");
+        } catch {
+          return match;
+        }
+        if (
+          !["thedssolution.com", "www.thedssolution.com"].includes(
+            url.hostname,
+          ) ||
+          !url.pathname.startsWith("/images/blog/imported/")
+        ) {
+          return match;
+        }
+
+        const filename = url.pathname.split("/").pop() || "";
+        const slug = filename
+          .replace(/\.[^.]+$/, "")
+          .replace(/-[a-f0-9]{12}$/i, "");
+        return `${prefix}${quote}${imagesBySlug.get(slug) || fallbackImage}${quote}`;
+      },
+    )
+    .replace(
+      /http:\/\/(?:www\.)?thedssolution\.com/gi,
+      "https://www.thedssolution.com",
+    );
+}
+
 function getArticleHeadings(body) {
   const usedIds = new Set();
   const markdownHeadings = [...body.matchAll(/^#{1,2}\s+(.+)$/gm)].map(
@@ -169,7 +229,8 @@ export default async function BlogArticle({ params }) {
   const parsedBody = articleBody.startsWith("<")
     ? articleBody
     : String(marked.parse(articleBody));
-  const articleHtml = formatImportedFaqs(parsedBody)
+  const normalizedBody = normalizeBlogBody(parsedBody, allPosts, post);
+  const articleHtml = formatImportedFaqs(normalizedBody)
     .replace(/<h1\b([^>]*)>([\s\S]*?)<\/h1>/gi, "<h2$1>$2</h2>")
     .replace(
       /<h2\b([^>]*)>([\s\S]*?)<\/h2>/gi,
