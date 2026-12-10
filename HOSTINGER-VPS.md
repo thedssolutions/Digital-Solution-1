@@ -114,6 +114,11 @@ cd /var/www/digital-solution/client && npm run build
 cd /var/www/digital-solution/admin && npm run build
 ```
 
+The client build copies `.next/static` and `public` into `.next/standalone`.
+When deploying a prepared standalone bundle, upload the complete
+`client/.next/standalone` directory so route-specific CSS and JavaScript assets
+are included with the server.
+
 Start the remaining services and configure PM2 to start on boot:
 
 ```sh
