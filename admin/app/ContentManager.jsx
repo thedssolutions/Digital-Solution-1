@@ -174,7 +174,9 @@ export default function ContentManager({ section, request }) {
           </div>
           <div className="grid gap-4 sm:grid-cols-2">
             <div>
-              <label>Title</label>
+              <label>
+                {section === "testimonialsContent" ? "Project name" : "Title"}
+              </label>
               <input
                 required
                 maxLength={180}

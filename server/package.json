@@ -9,6 +9,7 @@
     "import:services": "node scripts/importWordPressServices.js",
     "sync:about": "node scripts/syncAboutContent.js",
     "sync:portfolio": "node scripts/syncPortfolio.js",
+    "import:portfolio-feedback": "node scripts/importPortfolioFeedback.js",
     "seed:seo": "node scripts/seedSeo.js",
     "migrate:cloudinary": "node scripts/migrateCloudinaryImages.js",
     "update:youtube": "node scripts/updateYoutubeLink.js"

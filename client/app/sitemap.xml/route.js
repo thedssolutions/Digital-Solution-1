@@ -13,7 +13,8 @@ function escapeXml(value) {
 }
 
 function sitemapEntry(siteUrl, entry) {
-  const loc = new URL(entry.path, `${siteUrl}/`).toString();
+  const path = String(entry.path || "/").trim().toLowerCase();
+  const loc = new URL(path, `${siteUrl.replace(/\/+$/, "")}/`).toString();
   const lastmod = entry.lastmod ? new Date(entry.lastmod) : null;
   if (lastmod && Number.isNaN(lastmod.getTime()))
     throw new Error(`Invalid sitemap lastmod for ${entry.path}.`);

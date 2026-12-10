@@ -282,7 +282,7 @@ export async function savePage(req, res) {
           description: String(body.description ?? "").slice(0, 1000),
           keywords: String(body.keywords ?? "").slice(0, 1000),
           focusKeyword: String(body.focusKeyword ?? "").slice(0, 200),
-          canonicalUrl: String(body.canonicalUrl ?? "").slice(0, 1000),
+          canonicalUrl: String(body.canonicalUrl ?? "").trim().slice(0, 1000),
           ogTitle: String(body.ogTitle ?? "").slice(0, 300),
           ogDescription: String(body.ogDescription ?? "").slice(0, 1000),
           blocks: body.blocks.map((block) => ({

@@ -1,6 +1,12 @@
 server {
     listen 80;
-    server_name thedssolution.com www.thedssolution.com;
+    server_name thedssolution.com;
+    return 301 https://www.thedssolution.com$request_uri;
+}
+
+server {
+    listen 80;
+    server_name www.thedssolution.com;
 
     location / {
         proxy_pass http://127.0.0.1:3000;

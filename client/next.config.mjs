@@ -19,6 +19,17 @@ const nextConfig = {
   async redirects() {
     return [
       {
+        source: "/:path*",
+        destination: "https://www.thedssolution.com/:path*",
+        permanent: true,
+        has: [
+          {
+            type: "host",
+            value: "thedssolution.com",
+          },
+        ],
+      },
+      {
         source: "/about/:slug",
         destination: "/about",
         permanent: true,

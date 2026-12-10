@@ -1,0 +1,179 @@
+.section {
+  margin: 64px 0 24px;
+  padding: 48px 0 12px;
+  border-top: 1px solid var(--ln);
+}
+
+.header {
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: var(--or);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.title {
+  margin-top: 10px !important;
+  font-size: clamp(26px, 3.5vw, 42px);
+  font-weight: 800;
+  line-height: 1.12;
+}
+
+.note {
+  margin-top: 10px;
+  color: var(--mut);
+  font-size: 14px;
+}
+
+.viewport {
+  overflow: hidden;
+  padding: 3px 2px 12px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(var(--visible-count), minmax(0, 1fr));
+  gap: 20px;
+  animation: enter 420ms ease both;
+}
+
+.card {
+  display: flex;
+  min-width: 0;
+  min-height: 320px;
+  flex-direction: column;
+  border: 1px solid var(--ln);
+  border-radius: 24px;
+  background: var(--pn);
+  padding: clamp(22px, 2.4vw, 34px);
+  box-shadow: 0 10px 32px -28px var(--or);
+}
+
+.quote {
+  position: relative;
+  flex: 1;
+  margin: 24px 0 0;
+  padding: 16px 48px 16px 40px;
+  color: var(--fg);
+  font-size: clamp(17px, 1.5vw, 21px);
+  font-style: italic;
+  line-height: 1.65;
+}
+
+.quote::before,
+.quote::after {
+  position: absolute;
+  color: #d8def2;
+  font-family: Georgia, serif;
+  font-size: 72px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.quote::before {
+  content: "\201C";
+  top: 2px;
+  left: -4px;
+}
+
+.quote::after {
+  content: "\201D";
+  right: 0;
+  bottom: -18px;
+}
+
+.client {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.clientInfo {
+  min-width: 0;
+}
+
+.name,
+.location {
+  display: block;
+}
+
+.name {
+  color: var(--fg);
+  font-size: clamp(20px, 2vw, 28px);
+  font-weight: 700;
+}
+
+.location {
+  margin-top: 3px;
+  color: var(--mut);
+  font-size: 14px;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.counter {
+  color: var(--mut);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid var(--ln);
+  border-radius: 50%;
+  background: var(--pn);
+  color: var(--fg);
+  font-size: 25px;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    border-color 180ms ease,
+    color 180ms ease,
+    transform 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-2px);
+  border-color: var(--or);
+  color: var(--or);
+}
+
+.button:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--or) 55%, transparent);
+  outline-offset: 3px;
+}
+
+@keyframes enter {
+  from {
+    opacity: 0.55;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cards {
+    animation: none;
+  }
+}

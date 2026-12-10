@@ -24,7 +24,15 @@ try {
     process.env.SEO_SITE_URL ||
     site?.data?.config?.site?.base_url ||
     "https://www.thedssolution.com";
-  const normalizedSiteUrl = new URL(siteUrl).origin;
+  const parsedSiteUrl = new URL(siteUrl);
+  if (
+    parsedSiteUrl.hostname === "thedssolution.com" ||
+    parsedSiteUrl.hostname === "www.thedssolution.com"
+  ) {
+    parsedSiteUrl.protocol = "https:";
+    parsedSiteUrl.hostname = "www.thedssolution.com";
+  }
+  const normalizedSiteUrl = parsedSiteUrl.origin;
   const globalSchemaJson = JSON.stringify([
     {
       "@context": "https://schema.org",

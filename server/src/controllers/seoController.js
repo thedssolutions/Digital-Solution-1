@@ -26,7 +26,7 @@ const pathSchema = z
       !/^\/(?:admin|api|_next|private|internal)(?:\/|$)/i.test(path),
     "Use a public site path beginning with /; admin, API, and private paths are not allowed.",
   )
-  .transform((path) => path.replace(/\/+$/, "") || "/");
+  .transform((path) => (path.replace(/\/+$/, "") || "/").toLowerCase());
 
 function isValidSchemaJson(value) {
   try {
@@ -190,7 +190,37 @@ const defaults = {
 function normalizeSiteUrl(value) {
   if (!value) return "";
   const parsed = new URL(value);
+  if (
+    parsed.hostname === "thedssolution.com" ||
+    parsed.hostname === "www.thedssolution.com"
+  ) {
+    parsed.protocol = "https:";
+    parsed.hostname = "www.thedssolution.com";
+  }
   return parsed.origin;
+}
+
+function normalizePublicUrl(value) {
+  if (!value) return "";
+  const parsed = new URL(value.trim());
+  if (
+    parsed.hostname === "thedssolution.com" ||
+    parsed.hostname === "www.thedssolution.com"
+  ) {
+    parsed.protocol = "https:";
+    parsed.hostname = "www.thedssolution.com";
+  }
+  parsed.pathname =
+    (parsed.pathname.replace(/\/+/g, "/").replace(/\/$/, "") || "/").toLowerCase();
+  parsed.hash = "";
+  return parsed.toString().replace(/\/$/, "");
+}
+
+function normalizePublicPath(value) {
+  if (typeof value !== "string") return "";
+  const trimmed = value.trim();
+  if (!trimmed.startsWith("/")) return "";
+  return (trimmed.replace(/\/+/g, "/").replace(/\/$/, "") || "/").toLowerCase();
 }
 
 async function getCurrentSettings() {
@@ -208,7 +238,7 @@ async function getCurrentSettings() {
   return {
     ...defaults,
     ...(settings ?? {}),
-    siteUrl,
+    siteUrl: normalizeSiteUrl(siteUrl),
     fallbackLastmod: site?.updatedAt ?? null,
   };
 }
@@ -237,11 +267,11 @@ function safeSettings(settings) {
 function toPublicPage(page) {
   if (!page) return null;
   return {
-    path: page.path,
+    path: normalizePublicPath(page.path),
     label: page.label || "",
     metaTitle: page.metaTitle ?? page.title ?? "",
     metaDescription: page.metaDescription ?? page.description ?? "",
-    canonicalUrl: page.canonicalUrl ?? "",
+    canonicalUrl: normalizePublicUrl(page.canonicalUrl) || "",
     ogTitle: page.ogTitle ?? "",
     ogDescription: page.ogDescription ?? "",
     ogImage: page.ogImage ?? "",
@@ -423,18 +453,21 @@ export async function getSitemapData(_req, res) {
   const urls = [...pages.values()]
     .filter(({ path }) => !blockedPath(path))
     .flatMap((page) => {
-      const seo = seoByPath.get(page.path);
+      const normalizedPath = normalizePublicPath(page.path);
+      if (!normalizedPath) return [];
+      const seo = seoByPath.get(normalizedPath) || seoByPath.get(page.path);
       if (seo?.noindex || seo?.includeInSitemap === false) return [];
       const lastmod =
         seo?.lastmod ||
-        sourceLastmod.get(page.path) ||
+        sourceLastmod.get(normalizedPath) ||
+        legacyByPath.get(normalizedPath)?.updatedAt ||
         legacyByPath.get(page.path)?.updatedAt ||
         seo?.updatedAt ||
         settings.fallbackLastmod ||
         null;
       return [
         {
-          path: page.path,
+          path: normalizedPath,
           lastmod: lastmod ? new Date(lastmod).toISOString() : null,
           changefreq: seo?.changefreq || "monthly",
           priority:
@@ -518,6 +551,8 @@ export async function saveAdminSeoSettings(req, res) {
     });
   const values = { ...parsed.data };
   if (values.siteUrl) values.siteUrl = normalizeSiteUrl(values.siteUrl);
+  if (values.defaultOgImage)
+    values.defaultOgImage = normalizePublicUrl(values.defaultOgImage);
   const settings = await SeoSettings.findOneAndUpdate(
     { key: "global" },
     { $set: { ...values, updatedBy: req.admin._id } },
@@ -548,6 +583,8 @@ export async function createAdminSeoPage(req, res) {
     });
   const values = {
     ...parsed.data,
+    canonicalUrl: normalizePublicUrl(parsed.data.canonicalUrl) || "",
+    ogImage: normalizePublicUrl(parsed.data.ogImage) || "",
     lastmod: parsed.data.lastmod ? new Date(parsed.data.lastmod) : null,
     updatedBy: req.admin._id,
   };
@@ -575,6 +612,8 @@ export async function updateAdminSeoPage(req, res) {
     });
   const values = {
     ...parsed.data,
+    canonicalUrl: normalizePublicUrl(parsed.data.canonicalUrl) || "",
+    ogImage: normalizePublicUrl(parsed.data.ogImage) || "",
     lastmod: parsed.data.lastmod ? new Date(parsed.data.lastmod) : null,
     updatedBy: req.admin._id,
   };

@@ -2,7 +2,7 @@
   "config": {
     "site": {
       "title": "DS Solution",
-      "base_url": "https://thedssolution.com",
+      "base_url": "https://www.thedssolution.com",
       "base_path": "/",
       "trailing_slash": false,
       "favicon": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359236/digital-solution/assets/client/images/favicon.png",

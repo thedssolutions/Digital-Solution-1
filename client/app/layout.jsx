@@ -76,10 +76,13 @@ export async function generateMetadata() {
     openGraph: {
       type: "website",
       siteName,
+      url: siteUrl,
       images: [ogImage],
     },
     twitter: {
       card: "summary_large_image",
+      title: siteName,
+      description: config.metadata.meta_description,
       images: [ogImage],
     },
     verification: {

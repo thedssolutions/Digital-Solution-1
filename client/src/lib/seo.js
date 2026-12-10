@@ -9,6 +9,23 @@ const localSeoSettings = {
   defaultOgImage: config.metadata.meta_image,
   globalSchemaJson: "[]",
 };
+
+function normalizeSiteUrl(value) {
+  if (typeof value !== "string" || !value.trim()) return "";
+  try {
+    const parsed = new URL(value);
+    if (
+      parsed.hostname === "thedssolution.com" ||
+      parsed.hostname === "www.thedssolution.com"
+    ) {
+      parsed.protocol = "https:";
+      parsed.hostname = "www.thedssolution.com";
+    }
+    return parsed.origin;
+  } catch {
+    return "";
+  }
+}
 const emptyScripts = {
   customHeadScripts: "",
   customBodyStartScripts: "",
@@ -59,7 +76,10 @@ export const getSeoSettings = cache(async function getSeoSettings() {
     const payload = await response.json();
     if (!payload || typeof payload !== "object" || Array.isArray(payload))
       throw new Error("SEO settings API returned an invalid response.");
-    return payload;
+    return {
+      ...payload,
+      siteUrl: normalizeSiteUrl(payload.siteUrl) || localSeoSettings.siteUrl,
+    };
   } catch (error) {
     console.warn("SEO settings unavailable; using local defaults.", error);
     return localSeoSettings;

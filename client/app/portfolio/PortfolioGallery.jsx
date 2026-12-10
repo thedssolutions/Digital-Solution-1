@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { adsCampaigns } from "@/lib/adsCampaigns";
+import PortfolioFeedback from "./PortfolioFeedback";
 import styles from "./PortfolioGallery.module.css";
 
 const CAT = {
@@ -535,10 +536,10 @@ export default function PortfolioGallery() {
                 {String(index + 1).padStart(2, "0")}
               </span>
               <div>
-                <h3>
+                <h2>
                   {service.title}
                   <span>{service.title2}</span>
-                </h3>
+                </h2>
                 <p>{SERVICE_COPY[service.type]}</p>
                 <span className={styles.go}>
                   Explore Projects <i>↗</i>
@@ -680,6 +681,7 @@ export default function PortfolioGallery() {
               </button>
             </div>
           )}
+          <PortfolioFeedback />
         </section>
       </div>
 
@@ -709,7 +711,7 @@ export default function PortfolioGallery() {
                 </Link>{" "}
                 / {TYL[current.type]} / {CAT[current.cat]}
               </div>
-              <h1 className={styles.dh}>{current.name}</h1>
+              <h2 className={styles.dh}>{current.name}</h2>
               <p className={styles.lead} style={{ maxWidth: 720 }}>
                 {current.summary}
               </p>

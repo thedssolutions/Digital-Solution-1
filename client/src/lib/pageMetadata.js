@@ -1,5 +1,6 @@
 import { cache } from "react";
 import { getPageSeo, getSeoSettings } from "./seo.js";
+import { normalizeCanonicalUrl, normalizePathname } from "./urlUtils.js";
 const pathAliases = {
   "/about": ["/about-us"],
   "/blog": ["/blogs"],
@@ -47,11 +48,17 @@ export const getPageMetadata = cache(
       settings.defaultOgImage ||
       fallback.openGraph?.images?.[0];
     const siteUrl = settings.siteUrl || fallback.metadataBase?.toString();
+    const normalizedPath = normalizePathname(path);
     const canonical =
-      page?.canonicalUrl?.trim() ||
-      (siteUrl
-        ? new URL(path, `${siteUrl.replace(/\/+$/, "")}/`).toString()
-        : "");
+      normalizeCanonicalUrl(
+        page?.canonicalUrl?.trim(),
+        `${siteUrl?.replace(/\/+$/, "") || "https://www.thedssolution.com"}${normalizedPath}`,
+      );
+    const normalizedOgImage =
+      normalizeCanonicalUrl(
+        typeof ogImage === "string" ? ogImage : "",
+        `${siteUrl?.replace(/\/+$/, "") || "https://www.thedssolution.com"}/`,
+      ) || ogImage;
 
     return {
       ...fallback,
@@ -69,15 +76,18 @@ export const getPageMetadata = cache(
         ? {
             openGraph: {
               ...fallback.openGraph,
+              type: "website",
+              url: canonical,
               ...(ogTitle ? { title: ogTitle } : {}),
               ...(ogDescription ? { description: ogDescription } : {}),
-              ...(ogImage ? { images: [ogImage] } : {}),
+              ...(normalizedOgImage ? { images: [normalizedOgImage] } : {}),
             },
             twitter: {
               ...fallback.twitter,
+              card: fallback.twitter?.card || "summary_large_image",
               ...(ogTitle ? { title: ogTitle } : {}),
               ...(ogDescription ? { description: ogDescription } : {}),
-              ...(ogImage ? { images: [ogImage] } : {}),
+              ...(normalizedOgImage ? { images: [normalizedOgImage] } : {}),
             },
           }
         : {}),
