@@ -136,20 +136,29 @@ health response should show `"database":"connected"`.
 
 ## Updating a deployment
 
-Pull the release, install dependencies and rebuild each changed Next.js app
-before reloading it. For a public website update:
+Pull the release and confirm the CMS API is healthy before rebuilding. Stop a
+Next.js app before replacing its `.next` build: otherwise the running process can
+serve HTML that references chunk files from the build that was just replaced.
+This causes client-side `ChunkLoadError` failures. The website will be briefly
+unavailable during the client build.
 
 ```sh
+cd /var/www/digital-solution
+git pull --ff-only
+curl -fsS https://api.thedssolution.com/api/health
+pm2 stop digital-solution-web
+
 cd /var/www/digital-solution/client
 npm ci
 npm run build
 
 cd /var/www/digital-solution
-pm2 reload digital-solution-web --update-env
+pm2 restart digital-solution-web --update-env
 pm2 save
 ```
 
 The build prepares `.next/standalone/.next/static` with the CSS and JavaScript
-chunks referenced by the generated pages. Rebuild the admin app similarly if it
-changed. If environment variables that start with `NEXT_PUBLIC_` change, rebuild
-the corresponding Next.js app before reloading PM2.
+chunks referenced by the generated pages. For admin updates, use the same
+stop-build-restart sequence with `digital-solution-admin`. If environment
+variables that start with `NEXT_PUBLIC_` change, rebuild the corresponding
+Next.js app before restarting PM2.
