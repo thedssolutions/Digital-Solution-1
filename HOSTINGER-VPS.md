@@ -136,13 +136,20 @@ health response should show `"database":"connected"`.
 
 ## Updating a deployment
 
-Pull the release, run `npm ci` in each changed app, rebuild the affected Next.js
-app, and reload the services:
+Pull the release, install dependencies and rebuild each changed Next.js app
+before reloading it. For a public website update:
 
 ```sh
-pm2 reload ecosystem.config.cjs --update-env
+cd /var/www/digital-solution/client
+npm ci
+npm run build
+
+cd /var/www/digital-solution
+pm2 reload digital-solution-web --update-env
 pm2 save
 ```
 
-If environment variables that start with `NEXT_PUBLIC_` change, rebuild the
-corresponding Next.js app before reloading PM2.
+The build prepares `.next/standalone/.next/static` with the CSS and JavaScript
+chunks referenced by the generated pages. Rebuild the admin app similarly if it
+changed. If environment variables that start with `NEXT_PUBLIC_` change, rebuild
+the corresponding Next.js app before reloading PM2.
