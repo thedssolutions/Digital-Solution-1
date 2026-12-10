@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import styles from "./PortfolioFeedback.module.css";
 
 const AUTOPLAY_DELAY = 6000;
 const DEFAULT_VISIBLE_COUNT = 3;
@@ -81,7 +80,7 @@ export default function PortfolioFeedback() {
 
   return (
     <section
-      className={styles.section}
+      className="my-16 border-t border-[var(--ds-border)] pb-3 pt-12"
       aria-labelledby="portfolio-feedback-title"
       onPointerEnter={() => setPaused(true)}
       onPointerLeave={() => setPaused(false)}
@@ -92,51 +91,75 @@ export default function PortfolioFeedback() {
         }
       }}
     >
-      <header className={styles.header}>
-        <p className={styles.eyebrow}>Client feedback</p>
-        <h2 className={styles.title} id="portfolio-feedback-title">
+      <header className="mx-auto mb-7 text-center">
+        <p className="text-[13px] font-bold uppercase tracking-[.1em] text-[var(--ds-primary)]">
+          Client feedback
+        </p>
+        <h2
+          className="mt-2.5 font-[family-name:var(--font-space-grotesk)] text-[clamp(26px,3.5vw,42px)] font-extrabold leading-[1.12]"
+          id="portfolio-feedback-title"
+        >
           What clients say about working with us
         </h2>
-        <p className={styles.note}>
+        <p className="mt-2.5 text-sm text-[var(--ds-muted)]">
           Feedback shared for completed projects.
         </p>
       </header>
 
-      <div className={styles.viewport}>
+      <div className="overflow-hidden px-0.5 pb-3 pt-[3px]">
         <div
-          className={styles.cards}
+          className="grid grid-cols-[repeat(var(--visible-count),minmax(0,1fr))] gap-5"
           key={index}
           style={{ "--visible-count": visibleVoices.length }}
         >
           {visibleVoices.map(({ voice, position }) => (
-            <figure className={styles.card} key={`${voice.name}-${position}`}>
-              <figcaption className={styles.client}>
-                <span className={styles.clientInfo}>
-                  <span className={styles.name}>{voice.name}</span>
+            <figure
+              className="flex min-h-[320px] min-w-0 flex-col rounded-3xl border border-[var(--ds-border)] bg-[var(--ds-surface)] p-[clamp(22px,2.4vw,34px)] shadow-[0_10px_32px_-28px_var(--ds-primary)]"
+              key={`${voice.name}-${position}`}
+            >
+              <figcaption className="flex items-center gap-4">
+                <span className="min-w-0">
+                  <span className="block font-[family-name:var(--font-space-grotesk)] text-[clamp(20px,2vw,28px)] font-bold text-[var(--ds-strong)]">
+                    {voice.name}
+                  </span>
                   {voice.country && (
-                    <span className={styles.location}>{voice.country}</span>
+                    <span className="mt-[3px] block text-sm text-[var(--ds-muted)]">
+                      {voice.country}
+                    </span>
                   )}
                 </span>
               </figcaption>
-              <blockquote className={styles.quote}>
+              <blockquote className="relative mt-6 flex-1 px-12 py-4 pl-10 text-[clamp(17px,1.5vw,21px)] italic leading-[1.65] text-[var(--ds-strong)]">
+                <span
+                  className="absolute -left-1 -top-1 font-serif text-[72px] not-italic leading-none text-[#d8def2]"
+                  aria-hidden="true"
+                >
+                  “
+                </span>
                 {voice.content}
+                <span
+                  className="absolute -bottom-[18px] right-0 font-serif text-[72px] not-italic leading-none text-[#d8def2]"
+                  aria-hidden="true"
+                >
+                  ”
+                </span>
               </blockquote>
             </figure>
           ))}
         </div>
       </div>
 
-      <div className={styles.controls}>
-        <span className={styles.counter}>
+      <div className="mt-3 flex items-center justify-between">
+        <span className="text-[13px] tabular-nums text-[var(--ds-muted)]">
           {String(index + 1).padStart(2, "0")} /{" "}
           {String(total).padStart(2, "0")}
         </span>
-        <div className={styles.buttons}>
+        <div className="flex gap-2.5">
           <button
             type="button"
             onClick={() => go(-1)}
             aria-label="Previous feedback"
-            className={styles.button}
+            className="grid size-[42px] cursor-pointer place-items-center rounded-full border border-[var(--ds-border)] bg-[var(--ds-surface)] text-[25px] leading-none text-[var(--ds-strong)] transition duration-200 hover:-translate-y-0.5 hover:border-[var(--ds-primary)] hover:text-[var(--ds-primary)] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-[var(--ds-primary)]"
           >
             ‹
           </button>
@@ -144,7 +167,7 @@ export default function PortfolioFeedback() {
             type="button"
             onClick={() => go(1)}
             aria-label="Next feedback"
-            className={styles.button}
+            className="grid size-[42px] cursor-pointer place-items-center rounded-full border border-[var(--ds-border)] bg-[var(--ds-surface)] text-[25px] leading-none text-[var(--ds-strong)] transition duration-200 hover:-translate-y-0.5 hover:border-[var(--ds-primary)] hover:text-[var(--ds-primary)] focus-visible:outline focus-visible:outline-[3px] focus-visible:outline-offset-[3px] focus-visible:outline-[var(--ds-primary)]"
           >
             ›
           </button>
