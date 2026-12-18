@@ -304,12 +304,12 @@ export default function SiteHeader({ config, menu }) {
         <form action="/blog" method="get" role="search" className="header-search-panel">
           <div className="flex items-start justify-between gap-4">
             <div>
-              <h2
+              <div
                 id="header-search-title"
                 className="text-text-dark text-xl font-bold"
               >
                 Search articles
-              </h2>
+              </div>
               <p className="text-text-light mt-1 text-sm">
                 Search blog posts by title, topic, or keyword.
               </p>

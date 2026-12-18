@@ -221,7 +221,7 @@ export default async function SmmPage() {
                   {plan.description}
                 </p>
                 <Link
-                  href={`/contact?plan=${encodeURIComponent(plan.name)}`}
+                  href={`/contact`}
                   className={
                     plan.popular
                       ? "bg-primary text-on-accent mb-8 flex min-h-12 items-center justify-between rounded-xl px-5 text-sm font-bold no-underline transition hover:brightness-110"

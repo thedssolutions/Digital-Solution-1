@@ -72,6 +72,9 @@ export async function generateMetadata() {
     },
     description: config.metadata.meta_description,
     authors: [{ name: config.metadata.meta_author }],
+    alternates: {
+    canonical: "/",
+    },
     icons: { icon: "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359223/digital-solution/assets/client/Dssolution-logo.png" },
     openGraph: {
       type: "website",

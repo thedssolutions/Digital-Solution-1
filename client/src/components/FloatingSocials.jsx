@@ -6,7 +6,7 @@ import {
 } from "react-icons/fa";
 
 // Keep the fixed social rail compact until a link is hovered or focused.
-// Social links and the WhatsApp number are provided by the CMS settings.
+//  and the WhatsApp number are provided by the CMS settings.
 
 const iconMap = {
   facebook: { Icon: FaFacebookF, bg: "bg-[#1877F2]" },
@@ -43,7 +43,7 @@ export default function FloatingSocials({ config, social }) {
 
   return (
     <aside
-      aria-label="Social links"
+      aria-label=""
       className="fixed top-1/2 left-0 z-40 hidden -translate-y-1/2 flex-col gap-1 md:flex"
     >
       {items.map(({ key, name, href }) => {
