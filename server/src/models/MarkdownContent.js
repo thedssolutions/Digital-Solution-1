@@ -10,7 +10,7 @@ const markdownContentSchema = new mongoose.Schema(
     published: { type: Boolean, default: true },
     order: { type: Number, default: 0 },
   },
-  { timestamps: true, minimize: false },
+  { timestamps: true, minimize: false, suppressReservedKeysWarning: true },
 );
 
 markdownContentSchema.index({ collection: 1, slug: 1 }, { unique: true });
