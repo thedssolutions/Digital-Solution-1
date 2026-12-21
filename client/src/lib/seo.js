@@ -1,8 +1,9 @@
 import { cache } from "react";
 import { getSiteSettings } from "./siteSettings.js";
+import { getCmsApiUrl } from "./cmsApiUrl.js";
 import config from "@/config/config.json";
 
-const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+const apiUrl = getCmsApiUrl();
 const localSeoSettings = {
   siteUrl: config.site.base_url,
   siteName: config.site.title,
@@ -37,7 +38,7 @@ let rendererUnavailableWarningShown = false;
 let legacySeoWarningShown = false;
 
 async function getJson(url, options, label) {
-  if (!apiUrl) throw new Error("NEXT_PUBLIC_CMS_API_URL is required for SEO.");
+  if (!apiUrl) throw new Error("CMS_API_URL is required for SEO.");
   const response = await fetch(url, options);
   if (!response.ok) throw new Error(`${label} returned ${response.status}.`);
   return response.json();

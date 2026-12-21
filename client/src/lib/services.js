@@ -8,7 +8,7 @@ function getServiceList(payload) {
 export const getServices = cache(async function getServices() {
   const apiUrl = getCmsApiUrl();
   if (!apiUrl) {
-    throw new Error("NEXT_PUBLIC_CMS_API_URL is required to load services.");
+    throw new Error("CMS_API_URL is required to load services.");
   }
 
   const response = await fetch(`${apiUrl}/services`, {
@@ -20,10 +20,18 @@ export const getServices = cache(async function getServices() {
   const services = getServiceList(await response.json());
   if (
     !services ||
-    services.some((service) => !service?.slug || !service?.title)
+    services.some(
+      (service) =>
+        !service ||
+        typeof service.slug !== "string" ||
+        !service.slug.trim() ||
+        typeof service.title !== "string" ||
+        !service.title.trim() ||
+        (service.summary != null && typeof service.summary !== "string"),
+    )
   ) {
     throw new Error(
-      "Services API response must contain items with slug and title.",
+      "Services API response must contain items with valid slug, title, and summary fields.",
     );
   }
   return services;

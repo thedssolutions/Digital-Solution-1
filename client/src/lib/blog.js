@@ -1,7 +1,8 @@
 import { cache } from "react";
 import { getContent, getContentCollection } from "@/lib/nextContent";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 
-const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+const apiUrl = getCmsApiUrl();
 
 function normalizeFirstPartyUrl(value) {
   try {

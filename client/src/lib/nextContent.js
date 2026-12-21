@@ -2,8 +2,9 @@ import { readFile } from "node:fs/promises";
 import { cache } from "react";
 import { join } from "node:path";
 import { parse } from "yaml";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 
-const contentApiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+const contentApiUrl = getCmsApiUrl();
 async function getSectionFromMarkdown(sectionId) {
   const markdown = await readFile(
     join(process.cwd(), "src", "content", "sections", `${sectionId}.md`),

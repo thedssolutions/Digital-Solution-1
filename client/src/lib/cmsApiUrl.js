@@ -1,11 +1,8 @@
-const cmsApiUrlKey = "NEXT_PUBLIC_CMS_API_URL";
+import "server-only";
 
 export function getCmsApiUrl() {
-  const apiUrl = (
-    process.env[cmsApiUrlKey] ||
-    process.env.NEXT_PUBLIC_CMS_API_URL
-  )
-    ?.trim()
-    .replace(/\/+$/, "");
-  return apiUrl || null;
+  const apiUrl =
+    process.env.CMS_API_URL?.trim() ||
+    process.env.NEXT_PUBLIC_CMS_API_URL?.trim();
+  return apiUrl?.replace(/\/+$/, "") || null;
 }

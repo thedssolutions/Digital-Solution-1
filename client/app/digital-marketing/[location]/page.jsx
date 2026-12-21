@@ -10,7 +10,9 @@ import {
 import { getPageMetadata } from "@/lib/pageMetadata";
 import PageRuntime from "@/components/PageRuntime";
 
-export const dynamicParams = false;
+// Pre-render the locations known at build time, while allowing locations added
+// in the CMS to render on their first request.
+export const dynamicParams = true;
 
 export async function generateStaticParams() {
   const { locations } = await getSiteSettings();
@@ -24,7 +26,7 @@ export async function generateMetadata({ params }) {
   const { locations } = await getSiteSettings();
   const place = findLocation(locations, location);
   if (!place) return {};
-  return getPageMetadata(`/digital-marketing/${location}`, {
+  return getPageMetadata(`/digital-marketing/${place.slug}`, {
     title: `Digital Marketing Agency in ${place.name}`,
     description: `SEO, Google Ads, Meta Ads, social media, web design and graphic design services for businesses in ${place.name}.`,
   });
@@ -32,16 +34,14 @@ export async function generateMetadata({ params }) {
 
 export default async function LocationPage({ params }) {
   const { location } = await params;
-  const [{ locations }, services] = await Promise.all([
-    getSiteSettings(),
-    getServices(),
-  ]);
+  const { locations } = await getSiteSettings();
   const place = findLocation(locations, location);
   if (!place) notFound();
+  const services = await getServices();
 
   return (
     <>
-      <PageRuntime path={`/digital-marketing/${location}`} />
+      <PageRuntime path={`/digital-marketing/${place.slug}`} />
       <PageHeader
         title={`Digital marketing services in ${place.name}`}
         subtitle={`Performance marketing, SEO, websites and creative design for businesses in ${place.name} — with zero lock-in contracts.`}

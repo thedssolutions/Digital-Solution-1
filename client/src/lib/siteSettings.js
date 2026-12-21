@@ -4,8 +4,9 @@ import menu from "@/config/menu.json";
 import social from "@/config/social.json";
 import theme from "@/config/theme.json";
 import { domesticLocations, internationalLocations } from "@/lib/footerData";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 
-const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+const apiUrl = getCmsApiUrl();
 const localSettings = {
   config,
   theme,
@@ -127,24 +128,64 @@ export function getDarkThemeCss(theme) {
 
 const slugify = (name) =>
   name
+    .normalize("NFKD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .trim()
     .toLowerCase()
     .replace(/&/g, "and")
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/(^-|-$)/g, "");
 
 export function getLocations(locations) {
-  const toLocations = (names) =>
-    names.map((name) => ({ name, slug: slugify(name) }));
+  if (!locations || typeof locations !== "object" || Array.isArray(locations)) {
+    throw new Error("CMS locations must be an object with location groups.");
+  }
+
+  const toLocations = (entries, group) => {
+    if (!Array.isArray(entries)) {
+      throw new Error(`CMS ${group} locations must be an array.`);
+    }
+
+    return entries.map((entry, index) => {
+      const isObject = entry && typeof entry === "object" && !Array.isArray(entry);
+      const name = typeof entry === "string" ? entry.trim() : entry?.name?.trim?.();
+      const configuredSlug = isObject ? entry.slug : "";
+      if (!name) {
+        throw new Error(`CMS ${group} location at index ${index} has no name.`);
+      }
+
+      const slug = slugify(
+        typeof configuredSlug === "string" && configuredSlug.trim()
+          ? configuredSlug
+          : name,
+      );
+      if (!slug) {
+        throw new Error(`CMS ${group} location at index ${index} has no valid slug.`);
+      }
+      return { name, slug };
+    });
+  };
 
   return {
-    domestic: toLocations(locations.domestic),
-    international: toLocations(locations.international),
+    domestic: toLocations(locations.domestic, "domestic"),
+    international: toLocations(locations.international, "international"),
   };
 }
 
 export function findLocation(locations, slug) {
+  if (typeof slug !== "string" || !slug.trim()) return undefined;
+
+  let decodedSlug;
+  try {
+    decodedSlug = decodeURIComponent(slug.trim());
+  } catch {
+    return undefined;
+  }
+  const normalizedSlug = slugify(decodedSlug);
+  if (!normalizedSlug) return undefined;
+
   const { domestic, international } = getLocations(locations);
   return [...domestic, ...international].find(
-    (location) => location.slug === slug,
+    (location) => location.slug === normalizedSlug,
   );
 }

@@ -1,9 +1,10 @@
 import { cache } from "react";
 import { adsCampaigns } from "./adsCampaigns";
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 
 export const getPortfolioProjects = cache(
   async function getPortfolioProjects() {
-    const apiUrl = process.env.NEXT_PUBLIC_CMS_API_URL?.replace(/\/+$/, "");
+    const apiUrl = getCmsApiUrl();
     if (!apiUrl) {
       console.warn(
         "CMS URL is not configured; portfolio showcase is disabled.",

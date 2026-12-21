@@ -4,7 +4,7 @@ import { getCmsApiUrl } from "@/lib/cmsApiUrl";
 export const getIndustries = cache(async function getIndustries() {
   const apiUrl = getCmsApiUrl();
   if (!apiUrl) {
-    throw new Error("NEXT_PUBLIC_CMS_API_URL is required to load industries.");
+    throw new Error("CMS_API_URL is required to load industries.");
   }
 
   const response = await fetch(`${apiUrl}/industries`, {

@@ -1,3 +1,5 @@
+import { getCmsApiUrl } from "@/lib/cmsApiUrl";
+
 function json(data, status = 200) {
   return Response.json(data, { status });
 }
@@ -49,10 +51,13 @@ export async function POST(request) {
     );
   }
 
-  const cmsApiUrl = (
-    process.env.NEXT_PUBLIC_CMS_API_URL ||
-    "http://localhost:4000/api"
-  ).replace(/\/$/, "");
+  const cmsApiUrl = getCmsApiUrl();
+  if (!cmsApiUrl) {
+    return json(
+      { success: false, error: "The contact service is not configured." },
+      503,
+    );
+  }
   let submissionResponse;
   try {
     submissionResponse = await fetch(`${cmsApiUrl}/contact-submissions`, {
