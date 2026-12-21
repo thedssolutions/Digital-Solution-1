@@ -97,29 +97,41 @@ export default async function SiteFooter({ config, menu, social, locations }) {
   const footerNavigation = visibleFooterLinks(menu.footer_primary);
   const footerServices = visibleFooterLinks(menu.footer_resource);
   const footerBottomLinks = visibleFooterLinks(footer.legalLinks);
-  const footerSocials = social.floating.filter((item) =>
-    ["facebook", "instagram", "linkedin", "youtube", "x", "pinterest"].includes(
-      item.name.toLowerCase(),
-    ),
-  );
-  for (const item of defaultSocial.footerOnly) {
-    if (
-      !footerSocials.some(
-        (socialItem) =>
-          socialItem.name.toLowerCase() === item.name.toLowerCase(),
+  const configuredSocials = footer.socialLinksConfigured === true;
+  const footerSocials = configuredSocials
+    ? (Array.isArray(footer.socialLinks) ? footer.socialLinks : []).map(
+        ({ name, url }) => ({ name, link: url }),
       )
-    ) {
-      footerSocials.push(item);
+    : social.floating.filter((item) =>
+        [
+          "facebook",
+          "instagram",
+          "linkedin",
+          "youtube",
+          "x",
+          "pinterest",
+        ].includes(item.name.toLowerCase()),
+      );
+  if (!configuredSocials) {
+    for (const item of defaultSocial.footerOnly) {
+      if (
+        !footerSocials.some(
+          (socialItem) =>
+            socialItem.name.toLowerCase() === item.name.toLowerCase(),
+        )
+      ) {
+        footerSocials.push(item);
+      }
     }
-  }
-  const defaultYoutube = defaultSocial.floating.find(
-    (item) => item.name.toLowerCase() === "youtube",
-  );
-  if (
-    defaultYoutube &&
-    !footerSocials.some((item) => item.name.toLowerCase() === "youtube")
-  ) {
-    footerSocials.push(defaultYoutube);
+    const defaultYoutube = defaultSocial.floating.find(
+      (item) => item.name.toLowerCase() === "youtube",
+    );
+    if (
+      defaultYoutube &&
+      !footerSocials.some((item) => item.name.toLowerCase() === "youtube")
+    ) {
+      footerSocials.push(defaultYoutube);
+    }
   }
   const phone = footer.phone || config.params.footer_phone;
   const email = footer.email || config.params.footer_email;

@@ -1,14 +1,14 @@
 // ─────────────────────────────────────────────────────────────
 // Instagram reels shown above the footer.
-// Account: https://www.instagram.com/digital__solutions___/
+// Account: https://www.instagram.com/thedssolution
 //
 // Manual fallback entries are used only when the Instagram API is unavailable.
 // Posts must be public for the Instagram player to work.
 // ─────────────────────────────────────────────────────────────
 
 export const instagram = {
-  handle: "digital__solutions___",
-  url: "https://www.instagram.com/digital__solutions___/",
+  handle: "thedssolution",
+  url: "https://www.instagram.com/thedssolution",
 };
 
 export const reels = [];
