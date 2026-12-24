@@ -12,7 +12,7 @@ const INTRO = [
 const TEAMS = [
   {
     title: "Why You Should Choose Digital Solution",
-    text: "Digital Solution, also known as “The DS Solution,” is a top digital marketing and web development company in Mohali. We are specialists in providing the best digital solutions to businesses and helping them grow online and achieve their business goals faster. Also, we have good experience in creating successful roadmaps for your business.",
+    text: "Digital Solution, also known as “The Digital Solution,” is a top digital marketing and web development company in Mohali. We are specialists in providing the best digital solutions to businesses and helping them grow online and achieve their business goals faster. Also, we have good experience in creating successful roadmaps for your business.",
   },
   {
     title: "Highly Experienced Web Development Team",

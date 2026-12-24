@@ -97,7 +97,7 @@ export default function StatsShowcase() {
             <img
               className="ss-bg"
               src="https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359222/digital-solution/assets/client/images/about/about-office.webp"
-              alt="DS Solution office workspace"
+              alt="Digital Solution office workspace"
               loading="lazy"
             />
             <div className="ss-veil" />

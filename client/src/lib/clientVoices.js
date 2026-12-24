@@ -4,7 +4,7 @@ export const clientVoices = [
     designation: "USA",
     projectName: "Digital Solution",
     content:
-      "The DS Solution developed a professional e-commerce website for our business. The team was very supportive, delivered the project on time, and understood all our requirements. We are very happy with the final result.",
+      "The Digital Solution developed a professional e-commerce website for our business. The team was very supportive, delivered the project on time, and understood all our requirements. We are very happy with the final result.",
   },
   {
     name: "Aarav S.",

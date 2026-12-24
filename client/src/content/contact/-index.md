@@ -1,7 +1,7 @@
 ---
 title: "Contact Us"
-meta_title: "Contact DS Solution | Mohali Digital Agency"
-description: "Talk to DS Solution about your website, brand and digital marketing goals."
+meta_title: "Contact Digital Solution | Mohali Digital Agency"
+description: "Talk to Digital Solution about your website, brand and digital marketing goals."
 image: ""
 draft: false
 

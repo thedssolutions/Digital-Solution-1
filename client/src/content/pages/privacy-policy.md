@@ -1,14 +1,14 @@
 ---
 title: "Privacy Policy"
-meta_title: "Privacy Policy | DS Solution"
-description: "Learn how DS Solution collects, uses, and protects information shared through its website and services."
+meta_title: "Privacy Policy | Digital Solution"
+description: "Learn how Digital Solution collects, uses, and protects information shared through its website and services."
 image: ""
 draft: false
 ---
 
 Last updated: November 30, 2026
 
-This Privacy Policy explains how DS Solution handles information when you visit our website or contact us about our services.
+This Privacy Policy explains how Digital Solution handles information when you visit our website or contact us about our services.
 
 ## Information You Provide
 

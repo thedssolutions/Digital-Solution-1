@@ -29,7 +29,7 @@ export async function generateMetadata() {
   return getPageMetadata("/", {
     title: "Digital Marketing, Websites & SEO",
     description:
-      "DS Solution helps ambitious businesses grow with digital marketing, website development, branding, SEO and performance campaigns.",
+      "Digital Solution helps ambitious businesses grow with digital marketing, website development, branding, SEO and performance campaigns.",
   });
 }
 
@@ -340,7 +340,7 @@ export default async function HomePage() {
                   Digital marketing and web development company in Mohali
                 </p>
                 <p className="home-partner-description">
-                  Digital Solution, also known as The DS Solution, is a digital
+                  Digital Solution, also known as The Digital Solution, is a digital
                   marketing and web development company helping businesses build
                   a stronger online presence. We bring strategy, creative work
                   and technology together to help you reach your business goals.

@@ -37,11 +37,11 @@ const JUNK_IMG =
 
 // Copy fixes for typos and leftover names in the imported pages.
 const TEXT_FIXES = [
-  [/DS\s+Soluiton/gi, "DS Solution"],
-  [/\bDS\s+solution\b/g, "DS Solution"],
-  [/\bDSSolutions\b/gi, "DS Solution"],
-  [/DS\s+Solutions[’']s/gi, "DS Solution's"],
-  [/\bCretu\b/g, "DS Solution"],
+  [/DS\s+Soluiton/gi, "Digital Solution"],
+  [/\bDS\s+solution\b/g, "Digital Solution"],
+  [/\bDSSolutions\b/gi, "Digital Solution"],
+  [/DS\s+Solutions[’']s/gi, "Digital Solution's"],
+  [/\bCretu\b/g, "Digital Solution"],
   [/Rocket[’']s\s+SEO\s+specialists/gi, "our SEO specialists"],
 ];
 

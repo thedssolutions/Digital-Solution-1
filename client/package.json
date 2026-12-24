@@ -1,8 +1,8 @@
 {
   "name": "digital-solution",
   "version": "1.0.1",
-  "description": "DS Solution digital agency website built with Next.js, React and Tailwind CSS",
-  "author": "DS Solution",
+  "description": "Digital Solution digital agency website built with Next.js, React and Tailwind CSS",
+  "author": "Digital Solution",
   "license": "MIT",
   "type": "module",
   "browserslist": [

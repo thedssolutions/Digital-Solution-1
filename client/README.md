@@ -1,6 +1,6 @@
-# DS Solution Website
+# Digital Solution Website
 
-A responsive DS Solution agency website built with Next.js, React and Tailwind CSS v4.
+A responsive Digital Solution agency website built with Next.js, React and Tailwind CSS v4.
 
 ## Getting started
 

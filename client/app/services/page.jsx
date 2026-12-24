@@ -8,7 +8,7 @@ export async function generateMetadata() {
   return getPageMetadata("/services", {
     title: "Digital Marketing & Business Services",
     description:
-      "Explore digital marketing, design and development services from DS Solution.",
+      "Explore digital marketing, design and development services from Digital Solution.",
   });
 }
 

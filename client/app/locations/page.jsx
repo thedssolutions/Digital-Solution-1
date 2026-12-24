@@ -8,7 +8,7 @@ export async function generateMetadata() {
   return getPageMetadata("/locations", {
     title: "Service Locations",
     description:
-      "Domestic and international locations where DS Solution delivers digital marketing, SEO, web development and design services.",
+      "Domestic and international locations where Digital Solution delivers digital marketing, SEO, web development and design services.",
   });
 }
 

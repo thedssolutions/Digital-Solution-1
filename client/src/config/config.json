@@ -1,6 +1,6 @@
 {
   "site": {
-    "title": "DS Solution",
+    "title": "Digital Solution",
     "base_url": "https://www.thedssolution.com",
     "base_path": "/",
     "trailing_slash": false,
@@ -8,7 +8,7 @@
     "logo": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359236/digital-solution/assets/client/images/ds-solution-logo.png",
     "logo_width": "190",
     "logo_height": "56",
-    "logo_text": "DS Solution"
+    "logo_text": "Digital Solution"
   },
   "settings": {
     "sticky_header": true
@@ -17,7 +17,7 @@
     "contact_form_action": "/api/contact",
     "checklist_form_action": "#",
     "apply_form_action": "#",
-    "copyright": "Copyright &copy; 2026 <strong>DS Solution</strong>. All rights reserved.",
+    "copyright": "Copyright &copy; 2026 <strong>Digital Solution</strong>. All rights reserved.",
     "footer_tagline": "Building websites. Building brands. Growing businesses.",
     "footer_email": "info@thedssolution.com",
     "footer_phone": "+91 88721 50361",
@@ -35,8 +35,8 @@
     "gtm_id": "GTM-XXXXXX"
   },
   "metadata": {
-    "meta_author": "DS Solution",
+    "meta_author": "Digital Solution",
     "meta_image": "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359243/digital-solution/assets/client/images/og-image.png",
-    "meta_description": "DS Solution helps ambitious businesses grow with digital marketing, website development, branding, SEO and performance campaigns."
+    "meta_description": "Digital Solution helps ambitious businesses grow with digital marketing, website development, branding, SEO and performance campaigns."
   }
 }

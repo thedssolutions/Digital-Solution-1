@@ -948,7 +948,7 @@ export default async function ServiceDetailPage({ params }) {
           url: `${baseUrl}/services/${service.slug}`,
           provider: {
             "@type": "Organization",
-            name: seoSettings.siteName || "DS Solution",
+            name: seoSettings.siteName || "Digital Solution",
             url: baseUrl,
           },
         },

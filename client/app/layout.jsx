@@ -108,7 +108,7 @@ export default async function RootLayout({ children }) {
   const { config, theme, menu, social, locations } = siteSettings;
   const globalSchemas = parseSchemaJson(seo.globalSchemaJson);
   const siteUrl = seo.siteUrl || config.site.base_url;
-  const siteName = seo.siteName || config.site.name || "DS Solution";
+  const siteName = seo.siteName || config.site.name || "Digital Solution";
   const defaultSchemas = globalSchemas.length
     ? globalSchemas
     : seo.globalSchemaConfigured

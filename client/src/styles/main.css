@@ -22,7 +22,7 @@
   @import "./funnel.css";
 }
 
-/* DS Solution brand tokens: blue, cyan and violet from the logo. */
+/* Digital Solution brand tokens: blue, cyan and violet from the logo. */
 @theme inline {
   --color-primary: var(--ds-primary);
   --color-primary-light: var(--ds-violet);

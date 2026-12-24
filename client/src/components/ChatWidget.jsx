@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { FaWhatsapp } from "react-icons/fa";
 
 const GREETING =
-  "Hi! 👋 I'm the DS Solution AI assistant. Ask me anything about SEO, ads, social media, websites or design.";
+  "Hi! 👋 I'm the Digital Solution AI assistant. Ask me anything about SEO, ads, social media, websites or design.";
 const SUGGESTIONS = [
   "What services do you offer?",
   "SMM plans pricing?",
@@ -69,7 +69,7 @@ export default function ChatWidget() {
           <header className="bg-primary text-on-accent flex items-center justify-between px-4 py-3">
             <div>
               <p className="text-on-accent mb-0 text-sm font-bold">
-                DS Solution AI
+                Digital Solution AI
               </p>
               <p className="text-on-accent mb-0 text-xs">
                 Usually replies in seconds

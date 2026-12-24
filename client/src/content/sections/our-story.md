@@ -6,7 +6,7 @@ ceo:
   image: "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359223/digital-solution/assets/client/images/avatar-lg.png"
   name: "Ronald Richards"
   role: "Founder & CEO"
-letter: '<p><strong class="text-white font-normal">At DS Solution, we know you started your local business to serve your community, not to become a software engineer.</strong> The problem is most modern marketing tools are too complex, scattered, and disconnected, which leaves you feeling overwhelmed and stuck in the daily admin grind.</p><br><p>We believe you shouldn''t have to pay for five different subscriptions or spend your weekends sending emails just to grow your company. We understand how frustrating it is to watch hard-earned leads slip through the cracks, which is why we built a single, unified platform that puts your follow-ups, reviews, and bookings on complete autopilot.</p>'
+letter: '<p><strong class="text-white font-normal">At Digital Solution, we know you started your local business to serve your community, not to become a software engineer.</strong> The problem is most modern marketing tools are too complex, scattered, and disconnected, which leaves you feeling overwhelmed and stuck in the daily admin grind.</p><br><p>We believe you shouldn''t have to pay for five different subscriptions or spend your weekends sending emails just to grow your company. We understand how frustrating it is to watch hard-earned leads slip through the cracks, which is why we built a single, unified platform that puts your follow-ups, reviews, and bookings on complete autopilot.</p>'
 letter_points_title: "Here's how we do it:"
 letter_points:
   - "1. Plug In Your Business Data"

@@ -3,14 +3,11 @@
 // Account: https://www.instagram.com/thedssolution
 //
 // Manual fallback entries are used only when the Instagram API is unavailable.
-// Posts must be public for the Instagram player to work.
 // ─────────────────────────────────────────────────────────────
-
 export const instagram = {
-  handle: "thedssolution",
+  handle: "thedssolution", 
   url: "https://www.instagram.com/thedssolution",
 };
-
 export const reels = [];
 
 export function getEmbedUrl(url = "") {
