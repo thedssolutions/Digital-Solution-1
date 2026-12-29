@@ -45,7 +45,7 @@ export default function LoginScreen() {
       >
         <img
           src="https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359286/digital-solution/assets/admin/ds-solution-logo.png"
-          alt="DS Solution"
+          alt="Digital Solution"
           className="mb-7 h-auto w-56"
         />
         <h1 className="text-2xl font-bold">

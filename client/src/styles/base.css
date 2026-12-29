@@ -89,3 +89,7 @@ html.lenis body {
 .lenis.lenis-smooth iframe {
   pointer-events: none;
 }
+.service-card-price
+{
+  display: none !important;
+}

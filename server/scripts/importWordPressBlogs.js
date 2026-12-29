@@ -361,7 +361,7 @@ async function importPosts() {
             summary: description,
             content,
             image,
-            author: author || "DS Solution",
+            author: author || "Digital Solution",
             data: metadata,
             published: post.status === "publish",
             order,

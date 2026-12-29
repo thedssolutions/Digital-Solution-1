@@ -3,7 +3,7 @@ import { AdminAuthProvider } from "../components/auth/AdminAuthProvider";
 import AdminShell from "../components/layout/AdminShell";
 
 export const metadata = {
-  title: "DS Solution | Content Admin",
+  title: "Digital Solution | Content Admin",
   description: "Manage website pages and SEO metadata.",
   icons: { icon: "https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359287/digital-solution/assets/admin/Dssolution-logo.png" },
 };

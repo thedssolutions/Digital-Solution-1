@@ -61,7 +61,7 @@ export default function Sidebar({ onLogout }) {
       <div className="mb-6 rounded-xl bg-white p-2.5">
         <img
           src="https://res.cloudinary.com/tzzws40h/image/upload/f_auto,q_auto/v1796359286/digital-solution/assets/admin/ds-solution-logo.png"
-          alt="DS Solution"
+          alt="Digital Solution"
           className="h-auto w-full"
         />
       </div>
@@ -156,7 +156,7 @@ export default function Sidebar({ onLogout }) {
           <span className="grid size-6 place-items-center text-lg">↪</span>
           Logout
         </button>
-        <p className="px-3 pt-3 text-xs text-slate-500">DS Solution · Admin</p>
+        <p className="px-3 pt-3 text-xs text-slate-500">Digital Solution · Admin</p>
       </div>
     </aside>
   );

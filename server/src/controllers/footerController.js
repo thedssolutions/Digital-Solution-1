@@ -23,6 +23,7 @@ const fields = [
   "serviceLinks",
   "legalLinks",
   "socialLinks",
+  "socialLinksConfigured",
 ];
 const links = (value) =>
   Array.isArray(value)
@@ -46,7 +47,9 @@ export async function saveFooter(req, res) {
   const data = {};
   for (const field of fields) {
     if (!(field in body)) continue;
-    if (field.endsWith("Links")) data[field] = links(body[field]);
+    if (field === "socialLinksConfigured")
+      data[field] = body[field] === true;
+    else if (field.endsWith("Links")) data[field] = links(body[field]);
     else
       data[field] = String(body[field] || "").slice(
         0,

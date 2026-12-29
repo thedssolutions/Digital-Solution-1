@@ -182,7 +182,7 @@ function schemaTemplate(type, page, settings) {
       url,
       provider: {
         "@type": "Organization",
-        name: settings.siteName || "DS Solution",
+        name: settings.siteName || "Digital Solution",
         url: settings.siteUrl || CLIENT_SITE,
       },
     };
@@ -199,14 +199,14 @@ function globalSchemaTemplate(type, settings) {
     return {
       "@context": "https://schema.org",
       "@type": "Organization",
-      name: settings.siteName || "DS Solution",
+      name: settings.siteName || "Digital Solution",
       url,
     };
   if (type === "WebSite")
     return {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      name: settings.siteName || "DS Solution",
+      name: settings.siteName || "Digital Solution",
       url,
       potentialAction: {
         "@type": "SearchAction",
@@ -217,7 +217,7 @@ function globalSchemaTemplate(type, settings) {
   return {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
-    name: settings.siteName || "DS Solution",
+    name: settings.siteName || "Digital Solution",
     url,
     image: settings.defaultOgImage || "",
     address: {

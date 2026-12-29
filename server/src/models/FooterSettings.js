@@ -31,6 +31,7 @@ const footerSettingsSchema = new mongoose.Schema(
     serviceLinks: { type: [linkSchema], default: [] },
     legalLinks: { type: [linkSchema], default: [] },
     socialLinks: { type: [linkSchema], default: [] },
+    socialLinksConfigured: { type: Boolean, default: false },
   },
   { timestamps: true, minimize: false },
 );

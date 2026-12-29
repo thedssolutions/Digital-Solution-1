@@ -158,7 +158,8 @@ export default function LegalDirectory({ categories, topics, services }) {
                   <h3>{service.title}</h3>
                   <p>{service.summary}</p>
                   <Link
-                    href={`/contact?service=${encodeURIComponent(service.title)}`}
+                    // href={`/contact?service=${encodeURIComponent(service.title)}`}
+                    href={`/contact`}
                     className="legal-service-link"
                   >
                     Discuss this need <span aria-hidden="true">↗</span>

@@ -54,11 +54,12 @@ Add Cloudinary credentials if admin image uploads are needed. Add other
 integration secrets only when those features are enabled. Keep all `.env` files
 on the server; never commit them or copy them into a public directory.
 
-Create `client/.env.production.local` with the production CMS URL and the
-matching shared secrets:
+Create `client/.env.production.local` with the server-only CMS URL and the
+matching shared secrets. Because the Next.js and API processes share this VPS,
+the private loopback address is suitable for server-to-server requests:
 
 ```dotenv
-NEXT_PUBLIC_CMS_API_URL=https://api.thedssolution.com/api
+CMS_API_URL=http://127.0.0.1:4000/api
 NEXT_PUBLIC_CLOUDINARY_CLOUD_NAME=your-cloudinary-cloud-name
 SEO_REVALIDATE_SECRET=the-same-value-as-server-NEXT_REVALIDATE_SECRET
 SEO_RENDERER_SECRET=the-same-value-as-server-SEO_RENDERER_SECRET
@@ -159,6 +160,7 @@ pm2 save
 
 The build prepares `.next/standalone/.next/static` with the CSS and JavaScript
 chunks referenced by the generated pages. For admin updates, use the same
-stop-build-restart sequence with `digital-solution-admin`. If environment
-variables that start with `NEXT_PUBLIC_` change, rebuild the corresponding
-Next.js app before restarting PM2.
+stop-build-restart sequence with `digital-solution-admin`. If the client
+`CMS_API_URL` changes, rebuild the client because static pages fetch CMS content
+during the build. If environment variables that start with `NEXT_PUBLIC_`
+change, rebuild the corresponding Next.js app before restarting PM2.

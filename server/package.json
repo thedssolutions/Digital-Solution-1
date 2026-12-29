@@ -6,6 +6,8 @@
   "scripts": {
     "dev": "node --watch src/index.js",
     "start": "node src/index.js",
+    "build": "node scripts/themeGenerator.js && next build && node scripts/prepareCpanel.mjs",
+    "build:cloudflare": "npm run build",
     "import:services": "node scripts/importWordPressServices.js",
     "sync:about": "node scripts/syncAboutContent.js",
     "sync:portfolio": "node scripts/syncPortfolio.js",

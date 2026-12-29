@@ -37,13 +37,13 @@ try {
     {
       "@context": "https://schema.org",
       "@type": "Organization",
-      name: "DS Solution",
+      name: "Digital Solution",
       url: normalizedSiteUrl,
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
-      name: "DS Solution",
+      name: "Digital Solution",
       url: normalizedSiteUrl,
       potentialAction: {
         "@type": "SearchAction",
@@ -57,7 +57,7 @@ try {
     {
       $setOnInsert: {
         siteUrl: normalizedSiteUrl,
-        siteName: "DS Solution",
+        siteName: "Digital Solution",
         globalSchemaJson,
       },
     },

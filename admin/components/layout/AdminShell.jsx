@@ -29,7 +29,7 @@ export default function AdminShell({ children }) {
       <header className="sticky top-0 z-40 border-b border-slate-200 bg-white/95 shadow-sm backdrop-blur">
         <div className="mx-auto flex max-w-[1600px] flex-wrap items-center justify-between gap-3 px-5 py-3">
           <div>
-            <h1 className="font-bold text-slate-900">DS Solution Admin</h1>
+            <h1 className="font-bold text-slate-900">Digital Solution Admin</h1>
             <p className="text-xs text-slate-500">
               Content management workspace
             </p>

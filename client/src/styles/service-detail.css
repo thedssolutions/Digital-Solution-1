@@ -225,3 +225,7 @@
 .sd-stat-value {
   font-variant-numeric: tabular-nums;
 }
+.service-card-price
+{
+  display: none !important;
+}
